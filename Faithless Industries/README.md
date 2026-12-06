@@ -6,7 +6,7 @@ The package includes three blocks: **POV Controller**, **Control Junction**, and
 
 ## Download and install
 
-1. [Download Faithless-Industries.zip](https://github.com/faithlessmessiah/space-engineers-2/releases/latest/download/Faithless-Industries.zip). See the [release notes](RELEASE-NOTES.md) for what changed.
+1. [Download Faithless-Industries.zip](https://raw.githubusercontent.com/faithlessmessiah/space-engineers-2/refs/heads/main/Faithless%20Industries/releases/Faithless-Industries.zip). See the [release notes](RELEASE-NOTES.md) for what changed.
 2. Install **Space Engineers 2** through Steam on Windows. Open the regular game once if this is a new Steam installation, then close it.
 3. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together.
 4. Leave Steam running and double-click **Start Faithless Industries.cmd** from the extracted folder. The launcher locates the Steam installation and loads the plugin and bundled block content for that session. Use it each time you want to play with the mod.
