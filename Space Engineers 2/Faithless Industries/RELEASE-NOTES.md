@@ -1,5 +1,7 @@
 # Faithless Industries release notes
 
+[Player guide](README.md)
+
 ## 0.1.0
 
 First standalone release under the Faithless Industries name.
