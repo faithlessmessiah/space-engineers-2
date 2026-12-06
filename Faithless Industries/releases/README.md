@@ -1,3 +1,3 @@
-# Past Faithless Industries releases
+# Faithless Industries release archive
 
-This folder holds versioned ZIPs for earlier public releases. The [current download](../../README.md#downloads-and-guides) is listed in the repository README.
+This folder holds a versioned ZIP for every public release. [Download the latest ZIP](../Faithless-Industries.zip?raw=true).
