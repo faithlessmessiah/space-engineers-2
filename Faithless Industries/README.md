@@ -4,11 +4,17 @@ Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to 
 
 The package includes three blocks: **POV Controller**, **Control Junction**, and **Weapons Junction**.
 
-## Download and install
+## Usage: Download, Install, and Run
 
-1. [Download the current Faithless Industries ZIP](https://github.com/faithlessmessiah/space-engineers-2#downloads-and-guides). See the [release notes](RELEASE-NOTES.md) for what changed.
-2. Install **Space Engineers 2** through Steam on Windows. Open the regular game once if this is a new Steam installation, then close it.
-3. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together.
+**Before you start:** You’ll need **Space Engineers 2** installed through Steam on Windows. If you already play through Steam, you’re ready to go. If you’ve never launched the game on this PC, open it once through Steam, then close it.
+
+1. [Download the current Faithless Industries ZIP](https://raw.githubusercontent.com/faithlessmessiah/space-engineers-2/main/Faithless%20Industries/Faithless-Industries.zip). See the [release notes](RELEASE-NOTES.md) for what changed.
+2. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together.
+
+Choose how you want to launch.
+
+- [Launch with the bundled launcher](#launch-with-the-bundled-launcher)
+- [Launch through Keen’s Prototype Hub](#launch-through-keens-prototype-hub)
 
 **built-for.txt** lists the Steam game build used to compile the plugin. The bundled launcher rejects older builds, and a later game update may require a new mod release.
 
