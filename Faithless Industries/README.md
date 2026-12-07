@@ -9,12 +9,15 @@ The package includes three blocks: **POV Controller**, **Control Junction**, and
 1. [Download the current Faithless Industries ZIP](https://github.com/faithlessmessiah/space-engineers-2#downloads-and-guides). See the [release notes](RELEASE-NOTES.md) for what changed.
 2. Install **Space Engineers 2** through Steam on Windows. Open the regular game once if this is a new Steam installation, then close it.
 3. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together.
-4. Leave Steam running and double-click **Start Faithless Industries.cmd** from the extracted folder. The launcher locates the Steam installation and loads the plugin and bundled block content for that session. Use it each time you want to play with the mod.
-5. Start with a new single-player world or a copy of an existing save. Open the build menu and look for the blocks under **Automation → Controllers** or search for them by name.
 
-If you are already reading this in the extracted package, start at step 4. **built-for.txt** lists the Steam game build used to compile the plugin. The launcher rejects older builds, and a later game update may require a new mod release.
+**built-for.txt** lists the Steam game build used to compile the plugin. The bundled launcher rejects older builds, and a later game update may require a new mod release.
 
-### Alternative launch through Keen’s Prototype Hub
+### Launch with the bundled launcher
+
+1. Leave Steam running and double-click **Start Faithless Industries.cmd** from the extracted folder. The launcher locates the Steam installation and loads the plugin and bundled block content for that session. Use it each time you want to play with the mod.
+2. Start with a new single-player world or a copy of an existing save. Open the build menu and look for the blocks under **Automation → Controllers** or search for them by name.
+
+### Launch through Keen’s Prototype Hub
 
 The Hub can launch the extracted Faithless Industries package through its **Extra args** field. This uses the same ZIP as the bundled launcher.
 
@@ -80,7 +83,7 @@ Both sequential modes follow **Selected Blocks** order. Select a row and use the
 
 - POV and junction settings and target references save with the world. Use Ctrl-click or Shift-click to select multiple rows in the block lists.
 - Copying POV Controller settings also copies its toolbar pages. On supported cockpit and control-seat toolbar pastes, **Enter POV** actions keep their original slots and pages when the destination has the matching cameras. Pasted actions only keep valid targets on the destination's connected ship.
-- If a save contains Faithless Industries blocks, use **Start Faithless Industries.cmd** or the [Prototype Hub launch steps](#alternative-launch-through-keens-prototype-hub). The standard Steam launch can run other worlds without this plugin.
+- If a save contains Faithless Industries blocks, use **Start Faithless Industries.cmd** or the [Prototype Hub launch steps](#launch-through-keens-prototype-hub). The standard Steam launch can run other worlds without this plugin.
 - If the three blocks are missing, close the game and check that you extracted the full ZIP. When using the Hub, also check that **Extra args** points to both the DLL and the `.vrgproj` in that extracted folder.
 - If the launcher cannot find Steam, run the bundled **find-game.ps1** with the **-SteamDir** option and point it at the folder containing **steam.exe**.
 - For troubleshooting, Faithless Industries writes logs under **%APPDATA%\SpaceEngineers2\Faithless Industries**. The main game logs are under **%APPDATA%\SpaceEngineers2\Temp\Logs**. Include the game build and relevant log when reporting an issue.
