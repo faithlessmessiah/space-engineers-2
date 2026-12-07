@@ -14,6 +14,22 @@ The package includes three blocks: **POV Controller**, **Control Junction**, and
 
 If you are already reading this in the extracted package, start at step 4. **built-for.txt** lists the Steam game build used to compile the plugin. The launcher rejects older builds, and a later game update may require a new mod release.
 
+### Alternative launch through Keen’s Prototype Hub
+
+The Hub can launch the extracted Faithless Industries package through its **Extra args** field. This uses the same ZIP as the bundled launcher.
+
+1. Extract the entire ZIP and keep `FaithlessIndustries.dll`, `0Harmony.dll`, and the `Mod` folder together. Close Space Engineers 2 and leave Steam running.
+2. Open the [SE2 Prototype Hub](https://2.spaceengineersgame.com/prototypes/) and leave the catalog prototypes unchecked.
+3. Paste the line below into **Extra args** at the bottom of the Hub. Replace `C:\SE2\Faithless Industries` in both places with your extraction folder. If the game is installed in a different Steam library, update both game data paths as well. Keep the quotes and paste everything as one line.
+
+   ```text
+   "-plugins:C:\SE2\Faithless Industries\FaithlessIndustries.dll" -startupTag:HUB -projectPaths:"C:\SE2\Faithless Industries\Mod\Faithless Industries.vrgproj" -globalProjectDirs:"C:\Program Files (x86)\Steam\steamapps\common\SpaceEngineers2\GameData";"C:\Program Files (x86)\Steam\steamapps\common\SpaceEngineers2\VRage\GameData"
+   ```
+
+4. Click **Launch Space Engineers 2**. In a new single-player world or a copy of an existing save, open the build menu and search for **POV Controller**, **Control Junction**, and **Weapons Junction** under **Automation → Controllers**.
+
+`-plugins` loads the gameplay DLL, `-projectPaths` loads the content project for the three blocks, and `-globalProjectDirs` points the game at its base and engine data. To launch through the Hub without Faithless Industries, close the game and clear **Extra args**.
+
 ## POV Controller
 
 1. Place a **POV Controller** where you want the viewpoint. It faces out from the side with the control box.
@@ -64,13 +80,13 @@ Both sequential modes follow **Selected Blocks** order. Select a row and use the
 
 - POV and junction settings and target references save with the world. Use Ctrl-click or Shift-click to select multiple rows in the block lists.
 - Copying POV Controller settings also copies its toolbar pages. On supported cockpit and control-seat toolbar pastes, **Enter POV** actions keep their original slots and pages when the destination has the matching cameras. Pasted actions only keep valid targets on the destination's connected ship.
-- If a save contains Faithless Industries blocks, launch it with **Start Faithless Industries.cmd**. The standard Steam launch can run other worlds without this plugin.
-- If the three blocks are missing, close the game and check that you extracted the full ZIP and launched from its folder.
+- If a save contains Faithless Industries blocks, use **Start Faithless Industries.cmd** or the [Prototype Hub launch steps](#alternative-launch-through-keens-prototype-hub). The standard Steam launch can run other worlds without this plugin.
+- If the three blocks are missing, close the game and check that you extracted the full ZIP. When using the Hub, also check that **Extra args** points to both the DLL and the `.vrgproj` in that extracted folder.
 - If the launcher cannot find Steam, run the bundled **find-game.ps1** with the **-SteamDir** option and point it at the folder containing **steam.exe**.
 - For troubleshooting, Faithless Industries writes logs under **%APPDATA%\SpaceEngineers2\Faithless Industries**. The main game logs are under **%APPDATA%\SpaceEngineers2\Temp\Logs**. Include the game build and relevant log when reporting an issue.
 
 ## Updating
 
-Close Space Engineers 2, download the newer ZIP, and extract it into a fresh folder. Use the new folder's launcher. Existing worlds that used the earlier POV Controller package still reference the same project and block IDs.
+Close Space Engineers 2, download the newer ZIP, and extract it into a fresh folder. Use the new folder's launcher or update **Extra args** to point to the new DLL and content project. Existing worlds that used the earlier POV Controller package still reference the same project and block IDs.
 
 **Today’s innovations for an uncertain tomorrow.**
