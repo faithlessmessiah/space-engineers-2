@@ -1,8 +1,10 @@
 # Faithless Industries for Space Engineers 2
 
+**Latest release: 1.1.0** · December 8, 2026
+
 Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to help you see and control more of your ship from a single seat. Use it to look down a salvage arm, operate connected machinery, or coordinate your ship's weapons through the same cockpit toolbar.
 
-The package includes three blocks: **POV Controller**, **Control Junction**, and **Weapons Junction**.
+The package includes the **POV Controller**, **POV Connector**, **Control Junction**, and **Weapons Junction**.
 
 ## Usage: Download, Install, and Run
 
@@ -35,22 +37,27 @@ The Hub can launch the extracted Faithless Industries package through its **Extr
    "-plugins:C:\SE2\Faithless Industries\FaithlessIndustries.dll" -startupTag:HUB -projectPaths:"C:\SE2\Faithless Industries\Mod\Faithless Industries.vrgproj" -globalProjectDirs:"C:\Program Files (x86)\Steam\steamapps\common\SpaceEngineers2\GameData";"C:\Program Files (x86)\Steam\steamapps\common\SpaceEngineers2\VRage\GameData"
    ```
 
-4. Click **Launch Space Engineers 2**. In a new single-player world or a copy of an existing save, open the build menu and search for **POV Controller**, **Control Junction**, and **Weapons Junction** under **Automation → Controllers**.
+4. Click **Launch Space Engineers 2**. In a new single-player world or a copy of an existing save, open the build menu and search for the Faithless Industries blocks by name.
 
-`-plugins` loads the gameplay DLL, `-projectPaths` loads the content project for the three blocks, and `-globalProjectDirs` points the game at its base and engine data. To launch through the Hub without Faithless Industries, close the game and clear **Extra args**.
+`-plugins` loads the gameplay DLL, `-projectPaths` loads the block content project, and `-globalProjectDirs` points the game at its base and engine data. To launch through the Hub without Faithless Industries, close the game and clear **Extra args**.
 
 ## POV Controller
 
 1. Place a **POV Controller** where you want the viewpoint. It faces out from the side with the control box.
 2. Drag it into a cockpit or control-seat toolbar slot and choose **Enter POV**. Activate that slot while seated.
-3. Add more **Enter POV** slots to the same toolbar page. In POV, press **[** or **]** to cycle through the cameras in slot order. The HUD heading shows the active camera's name.
-4. Scroll for up to **3×** zoom. Hold **Alt** and move the mouse for free look, then double-tap **Alt** to recenter. Press **K** to open the Control Panel at the active controller, or **Esc** to return to the previous view.
+3. Add more **Enter POV** slots to the same toolbar page. In POV, press **[** or **]** to cycle through usable POV Controllers and POV Connectors in slot order. The name above the toolbar follows the active block, including any name you’ve given it.
+4. Scroll for up to **3×** zoom in the POV Controller. Press **Esc** to return to the cockpit view while staying seated.
 
-Set up the POV Controller's own toolbar in its Control Panel. That toolbar appears when you enter POV and the previous toolbar returns when you leave.
+### Choose what the controls do
+
+Set **Control** in the controller’s terminal. The view always looks out from the POV Controller.
+
+- **Custom** uses your assigned mechanical axes and the POV Controller’s own toolbar. Leave the assignments empty for a camera-only setup. Hold **Alt** and move the mouse for free look, double-tap **Alt** to recenter, or press **K** to open the active controller’s Control Panel.
+- **Ship** uses the normal cockpit flight controls while you look through the POV Controller. The seat toolbar stays available. Under **Control Orientation**, choose **Ship** to fly relative to the cockpit or **Controller** to fly relative to the camera. For example, with a right-facing controller and **Controller** selected, pressing forward moves the ship toward the right-facing view.
 
 ### Mechanical axes
 
-In the controller's **Control Options**, choose an axis, select a compatible item in **Available Blocks**, and click **Add Block**. Leave the assignments empty for a camera-only setup.
+With **Control** set to **Custom**, open **Control Options**, choose an axis, select a compatible item in **Available Blocks**, and click **Add Block**.
 
 - **Yaw and Pitch** use mouse movement with their own sensitivity and inversion options.
 - **Roll** uses **Q/E**. **Strafe** uses **A/D**.
@@ -67,6 +74,14 @@ In the controller's **Control Options**, choose an axis, select a compatible ite
 4. Set **Smoothing** and **Lock on Stop** on the junction. Each target uses its own **Control Velocity**. A block already assigned to an axis on the active POV Controller is skipped to avoid competing inputs.
 
 Switch junctions from the toolbar. Switching or leaving POV stops the previous group.
+
+## POV Connector
+
+Choose the **0.5 m** or **1.5 m** POV Connector in the build menu. Both sizes retain the matching stock connector’s docking functions and recipe, plus one Glass and two Electronic Parts.
+
+1. Add the connector’s **Enter POV** action to a cockpit or control-seat toolbar. Activate it while seated to look straight out from the connector’s mating face. You can fly and dock while using this view.
+2. In the connector’s terminal, set **Control Orientation** to **Ship** to keep the cockpit’s axes, or **Connector** to make movement and rotation follow the connector’s facing. **Ship** is the default. The setting saves per connector.
+3. Use **[** and **]** to cycle through controllers and connectors on the same toolbar page. Press **Esc** to return to the cockpit view.
 
 ## Weapons Junction
 
@@ -88,9 +103,10 @@ Both sequential modes follow **Selected Blocks** order. Select a row and use the
 ## Saves, copy and paste, and troubleshooting
 
 - POV and junction settings and target references save with the world. Use Ctrl-click or Shift-click to select multiple rows in the block lists.
+- A POV on another connected grid is available while that grid is connected. Disconnecting ends an active remote POV. Reconnecting makes its assigned toolbar action usable again.
 - Copying POV Controller settings also copies its toolbar pages. On supported cockpit and control-seat toolbar pastes, **Enter POV** actions keep their original slots and pages when the destination has the matching cameras. Pasted actions only keep valid targets on the destination's connected ship.
 - If a save contains Faithless Industries blocks, use **Start Faithless Industries.cmd** or the [Prototype Hub launch steps](#launch-through-keens-prototype-hub). The standard Steam launch can run other worlds without this plugin.
-- If the three blocks are missing, close the game and check that you extracted the full ZIP. When using the Hub, also check that **Extra args** points to both the DLL and the `.vrgproj` in that extracted folder.
+- If the blocks are missing, close the game and check that you extracted the full ZIP. When using the Hub, also check that **Extra args** points to both the DLL and the `.vrgproj` in that extracted folder.
 - If the launcher cannot find Steam, run the bundled **find-game.ps1** with the **-SteamDir** option and point it at the folder containing **steam.exe**.
 - For troubleshooting, Faithless Industries writes logs under **%APPDATA%\SpaceEngineers2\Faithless Industries**. The main game logs are under **%APPDATA%\SpaceEngineers2\Temp\Logs**. Include the game build and relevant log when reporting an issue.
 
