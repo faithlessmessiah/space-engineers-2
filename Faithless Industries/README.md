@@ -1,17 +1,17 @@
 # Faithless Industries for Space Engineers 2
 
-**Latest release: 1.1.0** · December 8, 2026
+**Latest release: 1.2.0** · December 12, 2026
 
 Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to help you see and control more of your ship from a single seat. Use it to look down a salvage arm, operate connected machinery, or coordinate your ship's weapons through the same cockpit toolbar.
 
-The package includes the **POV Controller**, **POV Connector**, **Control Junction**, and **Weapons Junction**.
+Version 1.2 adds the **G.H.O.S.T. Plate** and **Control Chair** to the **POV Controller**, **POV Connector**, **Control Junction**, and **Weapons Junction**. If you received the 1.2 package, use its bundled launcher and [release notes](RELEASE-NOTES.md).
 
 ## Usage: Download, Install, and Run
 
 **Before you start:** You’ll need **Space Engineers 2** installed through Steam on Windows. If you already play through Steam, you’re ready to go. If you’ve never launched the game on this PC, open it once through Steam, then close it.
 
-1. [Download the current Faithless Industries ZIP](https://raw.githubusercontent.com/faithlessmessiah/space-engineers-2/main/Faithless%20Industries/Faithless-Industries.zip). See the [release notes](RELEASE-NOTES.md) for what changed.
-2. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together.
+1. [Download Faithless Industries 1.2.0](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.0/Faithless-Industries-1.2.0.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
+2. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together. The included `version.txt` identifies the package you extracted.
 
 Choose how you want to launch.
 
@@ -23,7 +23,7 @@ Choose how you want to launch.
 ### Launch with the bundled launcher
 
 1. Leave Steam running and double-click **Start Faithless Industries.cmd** from the extracted folder. The launcher locates the Steam installation and loads the plugin and bundled block content for that session. Use it each time you want to play with the mod.
-2. Start with a new single-player world or a copy of an existing save. Open the build menu and look for the blocks under **Automation → Controllers** or search for them by name.
+2. Start with a new single-player world or a copy of an existing save. Open the build menu and search for the blocks by name. The POV and junction blocks are under **Automation → Controllers**.
 
 ### Launch through Keen’s Prototype Hub
 
@@ -40,6 +40,17 @@ The Hub can launch the extracted Faithless Industries package through its **Extr
 4. Click **Launch Space Engineers 2**. In a new single-player world or a copy of an existing save, open the build menu and search for the Faithless Industries blocks by name.
 
 `-plugins` loads the gameplay DLL, `-projectPaths` loads the block content project, and `-globalProjectDirs` points the game at its base and engine data. To launch through the Hub without Faithless Industries, close the game and clear **Extra args**.
+
+## G.H.O.S.T. Plate
+
+Use the 0.5 m, 1.5 m, and 2.5 m plates to hold a working gap, follow terrain, and park at hover height. Search the build menu for **G.H.O.S.T. Plate**. The [G.H.O.S.T. Plate operator and integration guide](GHOST-PLATE-GUIDE.md) explains sizing, the field, terminal settings, commissioning, and parking.
+
+## Control Chair
+
+1. Search the build menu for **Control Chair** under **Control → Cockpits**. Place the 1.5 m chair facing forward on a powered grid with your usual flight or driving controls.
+2. Sit in the chair to steer with the standard controls. The normal cockpit HUD is available in first and third person.
+3. Open the seated toolbar configuration with **G** and add block actions as you would in a cockpit. Toolbar slots are configured on each seat.
+
 
 ## POV Controller
 

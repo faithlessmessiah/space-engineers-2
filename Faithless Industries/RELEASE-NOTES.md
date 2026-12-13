@@ -2,6 +2,70 @@
 
 [Player guide](README.md)
 
+## 1.2.0
+
+Faithless Industries 1.2 adds practical near-surface flight with the **G.H.O.S.T. Plate** and a new **Control Chair** for open cockpits and compact bridges. The package includes the plugin, compiled block content, Windows launcher, and [G.H.O.S.T. Plate operator and integration guide](GHOST-PLATE-GUIDE.md).
+
+### G.H.O.S.T. Plate
+
+- **Three magnetic plate sizes.** The 0.5 m, 1.5 m, and 2.5 m plates are rated at 150, 2,000, and 8,000 kN. Maximum GEL Thickness is 2.5, 5, and 10 m respectively, with 5, 10, and 20 m maximum Reach. The medium plate uses the existing block identity with a new magnetic exterior, placement preview, and icon. The two closest detail levels have been optimized.
+- **Firm lift and braking.** Four corner sensors measure clearance. The plate automatically brakes toward the selected gap, shifts lift toward the corners that need it, and applies a proportional reduction when the combined demand exceeds its force budget. The field repels along the plate axis when it can sense a surface. Downward-facing plates can check ahead for a rise and respond to measured clearance closing even when a forward probe cannot see it.
+- **Three leveling references.** Follow Surface tracks terrain, Blended Leveling aims between terrain and gravity, and Level to Gravity aims at the horizon. Aligned plates share load and account for uneven weight in supported modes. Bringing an additional plate into range hands off support gradually as it approaches its own target gap.
+- **Independent tuning.** Adjust GEL Thickness, GEL Reach, Face Offset, and Plate Inertial Dampening. Set near-surface pitch and roll authority independently, with both stock gyro axes set to Disabled on new plates while the field is coupled. Tune plate groups or use the native Copy/Paste Block Settings commands. The terminal explains HOVER, GLIDE, and GEL alongside the electricity readouts.
+- **Cockpit toolbar presets.** Assign a plate or an all-G.H.O.S.T. group to a toolbar slot. Store a value for Thickness, Reach, Face Offset, or Inertial Dampening. Assign the three leveling references directly, or set near-surface gyro pitch, gyro roll, and Lower on Park. Use separate slots for settings you want to recall in flight.
+- **Park uses the stock command.** Press **P** to arm or release. A craft can lock at its hover gap, or settle first with **Lower on Park** enabled. The Ghost Plate prompt appears near a stop, at 1 km/h or slower, after a brief settle with a surface in reach. The cockpit’s parked indicator reflects the engaged brake.
+- **Power and cockpit fixes.** Firm lift uses half the earlier experimental lift power rate. Each plate draws 2 kW on standby and has a 4 MW input cap. The stock Thrust Overload check accounts for delivered Ghost lift and an engaged park lock. Leaving a Ghost-equipped craft clears the stale vehicle reference that could make personal dampeners pull the pilot upward.
+
+### Control Chair
+
+- **New 1.5 m pilot chair.** The open passenger-chair form uses the stock Control Seat’s piloting, block settings, permissions, action toolbar, and cockpit cameras. The flight HUD shows the normal cockpit indicators in first and third person. Configure each seat’s toolbar in that seat.
+
+### Upgrading from a preview
+
+- Firm is the single lift model. Per-size field ratings replace the Field Strength slider. Earlier experimental lift, stiffness, damping, and attraction controls have been retired. Applicable saved settings carry forward within the new size limits.
+- The POV Controller, POV Connector, Control Junction, and Weapons Junction from 1.1 remain in the package. Use the bundled launcher and a single-player save copy for the first session after updating.
+
+## Planned for the next release
+
+- **Control Junction — Lock on Stop:** Keep an automatically locked rotor in position when the pilot exits POV. Release the lock when the rotor receives its next movement command. Pending implementation and in-game verification.
+
+## 1.2.0-GHOST-Braking-Lift
+
+- Tests an upward lift correction when stock inertial dampeners produce downward thrust. Active upward-facing G.H.O.S.T. Plates share the correction, subject to field strength, sensing range, and available electricity. An intentional descent disables the correction.
+
+## 1.2.0-GHOST-Surface-Dampening
+
+- Tested surface-normal dampening. This made the dip worse and introduced dipping under acceleration, so the change was backed out. The local diagnostic build restores the Close-Range dampening calculation and records plate force, grid motion, power, and active load sharing in Debug.
+
+## 1.2.0-GHOST-Close-Range
+
+- Each plate pushes back progressively harder below its own target gap. The exponential curve preserves fine control near the target and adds stronger lift close to the sensed surface, within the selected force and electrical limits.
+
+## 1.2.0-GHOST-Attraction
+
+- Added **Allow Attraction** to individual plates and groups. Turn it off to prevent the field from pulling toward the detected surface while keeping lift and upward braking. The toggle saves with each plate and is included in copied settings.
+
+## 1.2.0-GHOST-Group-Controls
+
+- G.H.O.S.T. Plate group sliders use the same labels as the individual plate controls.
+
+## 1.2.0-GHOST-Group-Tuning
+
+- Select a G.H.O.S.T. Plate group in the terminal to adjust all six settings. Each group edit changes one setting on the selected plates and preserves individual adjustments to the others.
+- Copy a plate’s tuning with **Copy Block Settings** and paste all six values onto one plate or a group of plates.
+
+## 1.2.0-GHOST-Tuning
+
+- Local test build with the staged G.H.O.S.T. flight defaults. Added Face Offset, renamed GEL Dampening, and raised the adjustable limits to 10 m of reach and 400 kN per plate. The default reach and force cap are 5 m and 200 kN.
+- G.H.O.S.T. Plate now uses a plate-specific 5.0 maximum-integrity multiplier.
+
+## 1.2.0 early development preview
+
+- Added the **G.H.O.S.T. Plate** local preview, replacing Ground Effect Plating while retaining its block identity. The fixed-surface field pushes or pulls over terrain, asteroids, and fixed grids in atmosphere or vacuum. It damps motion and offsets gravity when power and force are available.
+- Added per-plate GEL Thickness, Reach, Stiffness, Viscosity, and Field Strength settings. Each plate applies force at its mounting point and shares a starting load estimate with other aligned plates. Default range, power, and force are starting values for in-game tuning.
+- G.H.O.S.T. Plate uses the stock light armor damage profile.
+- Updated the plate recipe to 5 Steel Plates, 3 Construction Components, 1 Wire, and 2 Electronic Parts.
+
 ## 1.1.0
 
 - Added **POV Connectors** in 0.5 m and 1.5 m sizes. Each retains the corresponding stock connector’s behavior and adds one Glass and two Electronic Parts to its recipe.
