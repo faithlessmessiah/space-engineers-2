@@ -2,6 +2,28 @@
 
 [Player guide](README.md)
 
+## 1.2.1
+
+Faithless Industries 1.2.1 adds live POV camera feeds to existing LCDs, lets you operate a remote controller from your cockpit view, and gives crane and docking automation access to magnetic plate lock status. The package includes the plugin, compiled block content, Windows launcher, and the [player guide](README.md).
+
+### POV camera feeds on existing LCDs
+
+- **Live feeds on standalone and built-in displays.** Select **POV Camera** under **Content Mode**, then add POV Controllers and POV Connectors from the connected ship. Each surface keeps its own ordered camera list and active source. Camera links survive reloads and block renames.
+- **Cockpit toolbar switching.** Assign **Toggle LCD POV** to cycle through the chosen LCD’s feeds. On blocks with multiple built-in displays, the action advances the first configured POV surface.
+- **Sharper detail in High.** Powered POV displays can double both dimensions of their stock texture, with a 2048-pixel long-side limit for the upgrade. High uses finer geometry from the camera view. Low and Medium use smaller captures. Standard Text and Image surfaces retain their stock resolution.
+- **Per-screen picture controls.** Set a 1–60 fps refresh target, choose Low, Medium, or High resolution, and adjust POV Brightness. New displays default to 60 fps, High, and neutral brightness. Exposure changes are smoothed independently on each display. Multiple feeds share the available render time.
+- **Rotation and camera titles.** Set a 90-degree-step rotation on the camera source, or override it for that camera on a particular LCD. Titles are optional, off by default, and support nine positions, three sizes, and a 75% opaque black backing. Video crops to fit the panel.
+- **Steadier cockpit video during status updates.** Changing text or background on another screen on the same seat preserves the last POV frame while the camera continues to update.
+
+### Control Only and magnetic automation
+
+- **Control Only toolbar action.** Assign a POV Controller to a cockpit toolbar slot and choose **Control Only** to use its custom movement, mouse aim, and toolbar while keeping the cockpit camera. Hold the stock free-look modifier, Alt by default, to look around the cockpit. Press the originating slot again or Esc to restore ship controls.
+- **Magnetic plates in the stock Event Controller.** Select **Block Connected** to watch actual magnetic lock state. Set **Equal To**, **On**, and **Or** for an indicator that turns on when the first plate locks and turns off when the last releases. The controller uses the stock condition, saved block references, and separate **When True** and **When False** action toolbars.
+
+### G.H.O.S.T. Plate reliability
+
+- **Grid removal no longer interrupts lift on other craft through a stale electrical connection.** A plate whose electrical sink has been detached is skipped during teardown. The fix was checked in Concordia by removing a vehicle while another remained in hover.
+
 ## 1.2.0
 
 Faithless Industries 1.2 adds practical near-surface flight with the **G.H.O.S.T. Plate** and a new **Control Chair** for open cockpits and compact bridges. The package includes the plugin, compiled block content, Windows launcher, and [G.H.O.S.T. Plate operator and integration guide](GHOST-PLATE-GUIDE.md).

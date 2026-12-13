@@ -1,16 +1,16 @@
 # Faithless Industries for Space Engineers 2
 
-**Latest release: 1.2.0** · December 12, 2026
+**Latest release: 1.2.1** · December 13, 2026
 
 Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to help you see and control more of your ship from a single seat. Use it to look down a salvage arm, operate connected machinery, or coordinate your ship's weapons through the same cockpit toolbar.
 
-Version 1.2 adds the **G.H.O.S.T. Plate** and **Control Chair** to the **POV Controller**, **POV Connector**, **Control Junction**, and **Weapons Junction**. If you received the 1.2 package, use its bundled launcher and [release notes](RELEASE-NOTES.md).
+Version 1.2.1 brings live camera feeds to existing LCDs, adds **Control Only** to the **POV Controller**, and lets the stock **Event Controller** react to a magnetic plate’s actual lock state. It includes the **G.H.O.S.T. Plate**, **Control Chair**, **POV Connector**, **Control Junction**, and **Weapons Junction**.
 
 ## Usage: Download, Install, and Run
 
 **Before you start:** You’ll need **Space Engineers 2** installed through Steam on Windows. If you already play through Steam, you’re ready to go. If you’ve never launched the game on this PC, open it once through Steam, then close it.
 
-1. [Download Faithless Industries 1.2.0](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.0/Faithless-Industries-1.2.0.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
+1. [Download Faithless Industries 1.2.1](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.1/Faithless-Industries-1.2.1.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
 2. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together. The included `version.txt` identifies the package you extracted.
 
 Choose how you want to launch.
@@ -61,10 +61,17 @@ Use the 0.5 m, 1.5 m, and 2.5 m plates to hold a working gap, follow terrain, an
 
 ### Choose what the controls do
 
-Set **Control** in the controller’s terminal. The view always looks out from the POV Controller.
+Set **Control** in the controller’s terminal to choose how **Enter POV** behaves. Both settings use the controller’s viewpoint.
 
 - **Custom** uses your assigned mechanical axes and the POV Controller’s own toolbar. Leave the assignments empty for a camera-only setup. Hold **Alt** and move the mouse for free look, double-tap **Alt** to recenter, or press **K** to open the active controller’s Control Panel.
 - **Ship** uses the normal cockpit flight controls while you look through the POV Controller. The seat toolbar stays available. Under **Control Orientation**, choose **Ship** to fly relative to the cockpit or **Controller** to fly relative to the camera. For example, with a right-facing controller and **Controller** selected, pressing forward moves the ship toward the right-facing view.
+
+### Operate a controller from the cockpit with Control Only
+
+1. Configure the POV Controller’s mechanical bindings and its own toolbar, then drag the controller onto a cockpit or control-seat toolbar slot and choose **Control Only**.
+2. Press the assigned slot while seated. The cockpit camera stays in place while movement, mouse aim, and the action toolbar operate the selected controller’s custom bindings. The active controller’s name appears with **Control Only** near the toolbar.
+3. Hold the stock free-look modifier, **Alt** by default, to look around the cockpit while mouse aim pauses on the controller. Release it to resume controller aim. The other controller bindings remain active.
+4. Press the original cockpit slot again or press **Esc** to give controls back to the ship. The number key for the original slot is reserved for exit while Control Only is active. Other slot keys run the controller’s toolbar actions.
 
 ### Mechanical axes
 
@@ -94,6 +101,28 @@ Choose the **0.5 m** or **1.5 m** POV Connector in the build menu. Both sizes re
 2. In the connector’s terminal, set **Control Orientation** to **Ship** to keep the cockpit’s axes, or **Connector** to make movement and rotation follow the connector’s facing. **Ship** is the default. The setting saves per connector.
 3. Use **[** and **]** to cycle through controllers and connectors on the same toolbar page. Press **Esc** to return to the cockpit view.
 
+## Live POV camera feeds on LCDs
+
+1. Power an existing LCD, cockpit, or control seat. Put a **POV Controller** or **POV Connector** on the same connected ship.
+2. Open the LCD block, cockpit, or control seat in the Control Panel. For a block with several screens, first use **Selected Surface** to choose the one you want. Set **Content Mode** to **POV Camera**.
+3. Choose a camera or connector under **POV Cameras** and click **Add to Selection**. The first source starts the feed. Add others in the order you want to cycle. To remove a source, highlight it under **Selected POV Cameras** and click **Remove from Selection**.
+4. To switch feeds while seated, drag the LCD block or seat into the cockpit toolbar and choose **Toggle LCD POV**. A standalone LCD cycles its own list and wraps at the end. On a block with multiple screens, the action cycles the first configured POV surface. Each surface still stores its own list.
+
+**Orientation.** Set **LCD Feed Rotation** on the source to correct its mounting in 90-degree steps. To override it on one screen, highlight that source in **Selected POV Cameras**, then set **Selected Camera Rotation**. Choose **Use Camera Setting** to follow the source again. The feed crops to the screen’s proportions.
+
+**Picture and performance.** **Refresh Rate** targets 1 to 60 frames per second per screen. New feeds default to 60 and existing feeds keep their saved rate. Active screens share one camera render per game frame, so delivered refresh can be lower when several feeds are active. **Render Resolution** offers **Low** at 128, **Medium** at 256, and **High**, the default, sized to the screen’s longer texture dimension up to 2048 pixels. High renders finer scene geometry. Powered POV screens can double their stock texture dimensions. **Text and Image** uses the stock texture size. Use a lower refresh target or capture resolution if several feeds make the game less smooth.
+
+**Brightness and labels.** **POV Brightness** adjusts the feed from −2 to +5, with 0 neutral. Each screen smooths changes in automatic exposure independently. **Show Camera Title** is off by default. Turn it on to display the source’s name on a black background at 75% opacity. **Title Position** offers nine positions with matching text alignment. **Title Size** offers Small, Medium, and Large. The title stays upright when the picture rotates.
+
+Camera lists, active sources, and display options save per screen. Renaming the blocks keeps their camera links. The current feed holds its last frame between updates, including while another screen on the same cockpit or seat changes text or color.
+
+## Magnetic plate lock status
+
+1. Open an **Event Controller** and set **Parameter** to **Block Connected**. This includes magnetic plates with Faithless Industries loaded. Changing the parameter clears the watched-block list, so choose it before adding blocks.
+2. Add the magnetic plates you want to watch. Set **Comparison Mode** to **Equal To**, **Compared value** to **On**, and **Condition Mode** to **Or**. The first plate that locks triggers **When True**. **When False** triggers after the last locked plate releases. Choose **And** when the job requires every selected plate to lock.
+3. Use the dropdown over the action slots to edit **When True** and **When False**. For a status LCD, configure **Set Text** with a message on each toolbar, such as **MAGNET LOCKED** and **MAGNET RELEASED**. Set the status screen’s content mode to **Text and Image**.
+4. For a built-in cockpit or control-seat display, put **Set Selected Surface** for the same block in the slot before **Set Text** on both toolbars. The action counts from zero, so **CustomDisplay04** uses **3**. A standalone LCD has only one surface and can go straight to **Set Text**.
+
 ## Weapons Junction
 
 1. Place a **Weapons Junction** and add compatible projectile weapons using **Available Blocks** and **Selected Blocks**.
@@ -115,7 +144,7 @@ Both sequential modes follow **Selected Blocks** order. Select a row and use the
 
 - POV and junction settings and target references save with the world. Use Ctrl-click or Shift-click to select multiple rows in the block lists.
 - A POV on another connected grid is available while that grid is connected. Disconnecting ends an active remote POV. Reconnecting makes its assigned toolbar action usable again.
-- Copying POV Controller settings also copies its toolbar pages. On supported cockpit and control-seat toolbar pastes, **Enter POV** actions keep their original slots and pages when the destination has the matching cameras. Pasted actions only keep valid targets on the destination's connected ship.
+- Copying POV Controller settings also copies its toolbar pages. On supported cockpit and control-seat toolbar pastes, **Enter POV** and **Control Only** actions keep their original slots and pages when the destination has the matching controllers. Pasted actions only keep valid targets on the destination's connected ship.
 - If a save contains Faithless Industries blocks, use **Start Faithless Industries.cmd** or the [Prototype Hub launch steps](#launch-through-keens-prototype-hub). The standard Steam launch can run other worlds without this plugin.
 - If the blocks are missing, close the game and check that you extracted the full ZIP. When using the Hub, also check that **Extra args** points to both the DLL and the `.vrgproj` in that extracted folder.
 - If the launcher cannot find Steam, run the bundled **find-game.ps1** with the **-SteamDir** option and point it at the folder containing **steam.exe**.
