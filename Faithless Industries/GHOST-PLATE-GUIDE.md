@@ -1,6 +1,6 @@
 # G.H.O.S.T. Plate operator and integration guide
 
-*Faithless Industries 1.2 · By Faithless Messiah*
+*Faithless Industries 1.2.2 · By Faithless Messiah*
 
 ## A suspension system for ships that work close to the surface
 
@@ -23,11 +23,19 @@ These are force ratings and setting limits. Each plate has a **4 MW** electrical
 ## Install and commission
 
 1. Launch Faithless Industries and open a single-player world or a copy of a save. Search the build menu for **G.H.O.S.T. Plate** and select a size. Fit the working face toward the surface you want to follow. For the first test, mount a plate near the loaded center of mass, facing down toward flat terrain.
-2. Power the craft and turn the plate on. Start with the defaults of **1 m GEL Thickness**, **5 m GEL Reach**, and **Follow Surface**. Approach slowly and allow the craft to settle. Check actual clearance at the lowest part of the hull and look at the terminal electricity readout.
+2. Power the craft and turn the plate on. Start with the placement defaults below and **Follow Surface**. Approach slowly and allow the craft to settle. Check actual clearance at the lowest part of the hull and look at the terminal electricity readout.
 3. For a larger or unevenly loaded hull, spread aligned plates around its working center of mass and keep their initial target gaps equal. Recheck after adding cargo or moving batteries. Mount some downward-facing lift near the nose if the first uphill transition closes the front clearance. If you recess a plate, account for the hull extending beyond its sensing face.
 4. Test at low speed on flat terrain, then on a gentle incline. Increase speed gradually while watching clearance and grid output. At a crest the terrain can fall out of reach, and the next landing depends on how quickly the field reacquires it and how much force and power are available. Retain conventional flight controls for maneuvers and recovery.
 
 ## Tune the terminal controls
+
+New plates start with the following GEL Thickness and GEL Reach settings.
+
+- **0.5 m plate** · 2 m thickness, 5 m reach.
+- **1.5 m plate** · 3 m thickness, 10 m reach.
+- **2.5 m plate** · 7 m thickness, 20 m reach.
+
+Every new plate starts with **Plate Inertial Dampening** at **1** and **Face Offset** at **0 m**. Existing plates keep their saved flight settings.
 
 - **GEL Thickness** sets the target gap from the sensing origin. Raise it to give a low hull more room, and check the electrical load again. If it dips below target during a hard approach, compare the plate’s electricity readout and the clearance at the actual hull.
 - **GEL Reach** sets the maximum sensing distance. Reach must be at least **0.5 m** greater than Thickness. More Reach gives the plate a larger sensing envelope along its face. The separate forward probe has its own speed-dependent range.
@@ -37,6 +45,24 @@ These are force ratings and setting limits. Each plate has a **4 MW** electrical
 - **Near-Surface Gyro - Pitch** and **Near-Surface Gyro - Roll** let stock gyros operate on that axis when set to **Active**. **Disabled** lets the plates handle that axis while a powered plate on the grid is coupled to a suitable surface. The stock gyro regains authority when coupling is lost. Yaw stays available. Fresh plates start with both set to **Disabled**. Existing plates keep their saved choices.
 
 Select multiple plates or save them as a block group to adjust a common setting. Group sliders use the range shared by the selected sizes. Changing one setting preserves the other per-plate values. To carry an entire setup over, use the terminal’s **Copy Block Settings** on a source plate, then **Paste Block Settings** on the destination plate or group. Destination limits still apply.
+
+### Plate lighting
+
+All plates use the built-in lighting preset, including plates already placed in a saved world. Each size scales its halo to the plate face. A faint blue patch appears while a powered plate senses a surface within **GEL Reach**. When a plate adds lift to correct its height, the blue fades toward white and the soft edge briefly expands and contracts. Once the correction subsides, the patch settles back toward blue. When the plate loses the surface, the light fades away.
+
+Use the light as a quick visual cue when filming or checking a hovercraft from outside. A plate can glow blue while carrying steady lift. A short, whiter pulse shows a height correction, for example when crossing a rise or a dip. For a numerical reading, use the HUD marker.
+
+### Read the lift percentage on the HUD
+
+Enable **Show On HUD** for a plate and use a marker display mode that shows titles. An individual plate’s title starts with its current delivered lift, such as **(42%) Forward Port Plate**. Putting the value first keeps it readable when a long name is shortened. The percentage is relative to that plate’s own rated maximum force, so a large and small plate showing the same percentage can be delivering different amounts of lift. The distance-only marker keeps the stock distance readout.
+
+Compare the percentages while hovering with cargo, then watch the forward and rear plates as you cross a rise. The markers show which plates carry the steady load and which add force during the correction.
+
+### Stagger plate engagement
+
+Downward-facing plates at different mounting heights can see different ground clearances at the same hull height. **Face Offset** lets you adjust that measured clearance without moving the block. Increasing it moves the sensing origin toward the ground, so the plate reads a smaller gap as long as the surface is still in front of the sensors.
+
+With the same GEL Thickness and Reach, a lower-mounted plate or a plate with a larger Face Offset can start correcting sooner. A higher-mounted or more recessed plate can add support later as the gap closes. This lets a main set carry steady hover while a second set adds lift on a rise or as the craft settles into a dip. Lift builds progressively with clearance and closing speed. Test one change at a time and check clearance at the lowest part of the hull.
 
 ## Recall settings from the cockpit toolbar
 
@@ -49,5 +75,11 @@ Select multiple plates or save them as a block group to adjust a common setting.
 1. Approach a surface within reach and slow down. The Ghost Plate **Park** prompt appears when the craft is at **1 km/h or slower**, rotating slowly, and has settled for about a quarter second. You can also press **P** or your remapped Park command early to arm it.
 2. With **Lower on Park** off, the plates lock the craft at the current hover gap when it settles. With it on, the craft descends toward the sensed surface before locking. Wait for the cockpit’s parked indicator before treating the craft as held.
 3. Press the same Park command again to release the lock and resume flying at the configured target gap.
+
+## Trigger actions when plates find or lose a surface
+
+1. Open an **Event Controller** and choose the stock **Sensor Active** parameter before adding the G.H.O.S.T. Plates you want to watch.
+2. Use **Equal To**, **On**, and **Or**. The True action runs when at least one watched plate detects a surface. The False action runs when the last watched plate loses detection. Choose **And** if you instead need every watched plate to detect a surface before the True action runs.
+3. Put your warning or fallback action under **When False** and the recovery action under **When True**. An enabled plate with standby power reports a surface when any of its corner sensors sees one within GEL Reach. The state must hold for about a quarter second before it changes, so a brief missed reading does not trigger the action.
 
 [Installation and other Faithless Industries blocks](README.md) · [Release notes](RELEASE-NOTES.md)

@@ -2,6 +2,17 @@
 
 [Player guide](README.md)
 
+## 1.2.2
+
+Faithless Industries 1.2.2 improves night camera feeds, adds a quarter-meter piston, and makes G.H.O.S.T. lift easier to monitor from the seat and from outside. See the [player guide and feature list](README.md#features-and-guides) for setup and examples.
+
+- **POV LCD night picture.** Normal feeds show headlight illumination and retain faint detail around the beam. The camera assigns lights using its own view and draws a continuous beam without projector patterns and louver bands. **Green Phosphor** and cool **White Phosphor** fade in at low light. Buttons for timers, toolbars, and Event Controllers target a specific screen. See the [LCD camera guide](POV-LCD-GUIDE.md).
+- **Automatic camera cycling.** Each screen with multiple sources cycles every five seconds by default. Adjust the interval or set it to zero for manual switching. Single-camera screens skip cycling. See the [LCD setup steps](POV-LCD-GUIDE.md#set-up-and-switch-feeds).
+- **G.H.O.S.T. lighting and lift HUD.** Plate size scales the light. Blue shows surface detection, and a pulse toward white shows a stronger lift correction. Detailed HUD labels put delivered lift first as a percentage of the individual plate’s rated force. See the [plate lighting and HUD instructions](GHOST-PLATE-GUIDE.md#plate-lighting).
+- **G.H.O.S.T. surface events and defaults.** Watch plate contact with the stock **Sensor Active** condition. New plates start with the size-specific clearance and reach in the guide, inertial dampening at one, and Face Offset at zero. Existing saves retain their flight settings. See the [G.H.O.S.T. Plate guide](GHOST-PLATE-GUIDE.md).
+- **Quarter-Meter Piston.** Adds a compact piston with a centered single-cell mount and a head for moving a quarter-meter block. Placement assets have been built and loaded. A full stroke under load still needs in-game verification. See the [piston guide](QUARTER-METER-PISTON-GUIDE.md).
+- **Mechanical hold after leaving the seat.** With **Lock on Stop** enabled, POV Controllers and Control Junctions stop commanding motion when you leave and complete a pending automatic hold after the normal delay. Retaking control and commanding movement releases an automatic hold. Check the behavior on your own loaded mechanism. See the [POV Controller guide](POV-CONTROLLER-GUIDE.md#mechanical-axes) and [Control Junction guide](CONTROL-JUNCTION-GUIDE.md).
+
 ## 1.2.1
 
 Faithless Industries 1.2.1 adds live POV camera feeds to existing LCDs, lets you operate a remote controller from your cockpit view, and gives crane and docking automation access to magnetic plate lock status. The package includes the plugin, compiled block content, Windows launcher, and the [player guide](README.md).
@@ -46,10 +57,6 @@ Faithless Industries 1.2 adds practical near-surface flight with the **G.H.O.S.T
 
 - Firm is the single lift model. Per-size field ratings replace the Field Strength slider. Earlier experimental lift, stiffness, damping, and attraction controls have been retired. Applicable saved settings carry forward within the new size limits.
 - The POV Controller, POV Connector, Control Junction, and Weapons Junction from 1.1 remain in the package. Use the bundled launcher and a single-player save copy for the first session after updating.
-
-## Planned for the next release
-
-- **Control Junction — Lock on Stop:** Keep an automatically locked rotor in position when the pilot exits POV. Release the lock when the rotor receives its next movement command. Pending implementation and in-game verification.
 
 ## 1.2.0-GHOST-Braking-Lift
 
