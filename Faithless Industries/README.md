@@ -21,9 +21,9 @@ Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to 
 - **[Quarter-Meter Piston](QUARTER-METER-PISTON-GUIDE.md)** · New in 1.2.2. Fit a compact actuator into a single quarter-meter cell to move a matching block in a latch, sensor mount, or small tool head.
 - **[Quarter-Meter Hinges and Rotors](QUARTER-METER-JOINTS-GUIDE.md)** · New in 1.2.3. Build compact articulated arms, sensor mounts, and rotating tools with matching quarter-meter heads and native mechanical controls.
 - **FLC04-HC cargo container** · New in 1.2.3. Four compact GHOST Plates and four POV Connectors equip the freight container for yard handling and visibility. The bundled launcher installs the included blueprint on first use. The package includes manual import instructions.
-- **[Compact vehicles and propulsion](COMPACT-VEHICLE-GUIDE.md)** · New in 1.2.3. Sport and Cruiser saddles, integrated thrusters, smaller vehicle blocks and curved windows. Includes the X-34-GT Landspeeder blueprint.
+- **[Compact vehicles and propulsion](COMPACT-VEHICLE-GUIDE.md)** · New in 1.2.3. Sport and Cruiser saddles, resized atmospheric and ion thrusters, smaller vehicle blocks and curved windows. Includes the X-34-GT Landspeeder blueprint.
 - **Yard Truck – FI-YT02-0GCM** · Included blueprint for cargo handling alongside FLC04-HC.
-- **[Full block and blueprint inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md)** · All 37 custom/resized block definitions and three blueprints. The three saddle designs are alpha.
+- **[Full block and blueprint inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md)** · All 34 custom/resized block definitions and three blueprints. The three saddle designs are alpha.
 - **[Weapons Junction](WEAPONS-JUNCTION-GUIDE.md)** · Operate a group from the seat or a POV Controller. Save an order for sequential fire, or use the reload options to manage the group.
 
 ### Use the features together

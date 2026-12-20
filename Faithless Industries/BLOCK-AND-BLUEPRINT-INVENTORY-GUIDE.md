@@ -1,8 +1,8 @@
 # Faithless Industries 1.2.3 — block and blueprint inventory
 
-The package includes 37 distinct add-on block definitions (counting the three mechanical heads separately) and three ready-to-import blueprints. Blocks with a new gameplay purpose are listed under original blocks, even where they use a stock model as the starting point. Resized blocks retain their stock gameplay purpose.
+The package includes 34 distinct add-on block definitions (counting the three mechanical heads separately) and three ready-to-import blueprints. Blocks with a new gameplay purpose are listed under original blocks, even where they use a stock model as the starting point. Resized blocks retain their stock gameplay purpose.
 
-## 1. Original blocks and new gameplay functions (16)
+## 1. Original blocks and new gameplay functions (13)
 
 ### G.H.O.S.T. and controls
 
@@ -21,12 +21,6 @@ The package includes 37 distinct add-on block definitions (counting the three me
 - Cruiser Saddle Seat — **Alpha**, swept-back bars, backrest and upright riding position
 
 All three saddles are functional prototypes. Their final skins and visual finish are still in development.
-
-### Multidirectional propulsion
-
-- Ion Multi-Thruster — 0.75 m, five equal outlets
-- Ion Multi-Thruster — 1 m, larger primary outlet and four smaller maneuvering outlets
-- Atmospheric Multi-Thruster — 1 m, larger primary outlet and three smaller maneuvering outlets
 
 ## 2. Resized stock blocks (21)
 

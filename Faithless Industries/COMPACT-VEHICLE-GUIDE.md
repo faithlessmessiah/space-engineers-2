@@ -1,6 +1,6 @@
 # Compact vehicles and propulsion
 
-Faithless Industries 1.2.3 expands the quarter-meter and half-meter vehicle-building options for speeders, motorcycles and compact utility craft. It also includes three saddle seats and integrated propulsion assemblies. These blocks use the game's usual placement, terminal, piloting, and resource-distribution controls.
+Faithless Industries 1.2.3 expands the quarter-meter and half-meter vehicle-building options for speeders, motorcycles and compact utility craft. It includes three saddle seats and resized atmospheric and ion thrusters. These blocks use the game's usual placement, terminal, piloting, and resource-distribution controls.
 
 ## Saddle seats (Alpha)
 
@@ -17,11 +17,6 @@ All three use bottom mounting and native cockpit controls. Place batteries, gyro
 - **Atmospheric thruster, 0.5 m**: 10 kN maximum thrust.
 - **Atmospheric thruster, 1.5 m**: 90 kN maximum thrust, with a wider housing and centered two-by-three quarter-meter mounting patches.
 - **Ion thruster, 0.5 m**: approximately 2.24 kN maximum thrust.
-- **Compact multi-direction ion thruster**: five equally sized outlets share a single rear mounting face.
-- **Integrated ion thruster**: a larger primary outlet with four smaller recessed maneuvering outlets.
-- **Integrated atmospheric thruster**: a larger primary outlet and three smaller outlets, leaving a side available for mounting.
-
-The integrated assemblies use the conventional flight controls to request thrust along their independent directions. The experimental outlet implementation is included with the plugin. Check mounting, direction, demand and braking behavior before relying on an unfamiliar design in a valued world.
 
 ## Compact blocks
 
