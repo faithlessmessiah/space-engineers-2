@@ -22,6 +22,8 @@ Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to 
 - **[Quarter-Meter Hinges and Rotors](QUARTER-METER-JOINTS-GUIDE.md)** · New in 1.2.3. Build compact articulated arms, sensor mounts, and rotating tools with matching quarter-meter heads and native mechanical controls.
 - **FLC04-HC cargo container** · New in 1.2.3. Four compact GHOST Plates and four POV Connectors equip the freight container for yard handling and visibility. The bundled launcher installs the included blueprint on first use. The package includes manual import instructions.
 - **[Compact vehicles and propulsion](COMPACT-VEHICLE-GUIDE.md)** · New in 1.2.3. Sport and Cruiser saddles, integrated thrusters, smaller vehicle blocks and curved windows. Includes the X-34-GT Landspeeder blueprint.
+- **Yard Truck – FI-YT02-0GCM** · Included blueprint for cargo handling alongside FLC04-HC.
+- **[Full block and blueprint inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md)** · All 37 custom/resized block definitions and three blueprints. The three saddle designs are alpha.
 - **[Weapons Junction](WEAPONS-JUNCTION-GUIDE.md)** · Operate a group from the seat or a POV Controller. Save an order for sequential fire, or use the reload options to manage the group.
 
 ### Use the features together
@@ -53,7 +55,7 @@ Choose how you want to launch.
 1. Leave Steam running and double-click **Start Faithless Industries.cmd** from the extracted folder. The launcher locates the Steam installation and loads the plugin and bundled block content for that session. Use it each time you want to play with the mod.
 2. Start with a new single-player world or a copy of an existing save. Open the build menu and search for the blocks by name. The POV and junction blocks are under **Automation → Controllers**.
 
-The bundled launcher adds the FLC04-HC cargo container and X-34-GT Landspeeder blueprints to your local blueprint library on first launch. For manual import when starting through the Prototype Hub, see `Blueprints/README.md` in the extracted package.
+The bundled launcher adds the FLC04-HC cargo container, Yard Truck and X-34-GT Landspeeder blueprints to your local blueprint library on first launch. For manual import when starting through the Prototype Hub, see `Blueprints/README.md` in the extracted package.
 
 ### Launch through Keen’s Prototype Hub
 

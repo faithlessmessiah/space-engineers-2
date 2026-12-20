@@ -36,12 +36,15 @@ Expanded GHOST surface handling, cockpit cameras, compact vehicles, building blo
 
 #### Compact vehicles, propulsion and blueprints
 
-- **Sport Saddle Seat and Sport Saddle Seat Twin Bar.** Quarter-meter sport seat body with two handlebar layouts, custom rider posture, and native flight controls. The half-meter-wide **Cruiser Saddle Seat** uses an upright rider posture and swept-back handles. The cockpit toolbar copy includes GHOST Plate configurations.
+- **Sport Saddle Seat and Sport Saddle Seat Twin Bar (Alpha).** Quarter-meter sport seat body with two handlebar layouts, custom rider posture, and native flight controls. The half-meter-wide **Cruiser Saddle Seat (Alpha)** uses an upright rider posture and swept-back handles. Their final skins and visual finish are still in development. The cockpit toolbar copy includes GHOST Plate configurations.
 - **Compact propulsion.** Adds 0.5 m atmospheric and ion thrusters, a 1.5 m atmospheric thruster with centered two-by-three side mounting patches, and three integrated multidirectional ion/atmospheric assemblies. The compact blocks provide additional options for narrow vehicle designs.
 - **Building blocks.** Adds quarter-meter batteries, gyroscopes and spotlights, a half-meter crate, a compact barrel, and six half-meter curved glass variants.
 - **Grid speed limit.** The cockpit and saddle terminal expose the game's per-grid speed value when speed limiting is enabled.
 - **LCD refinements.** The toolbar action is now named Cycle LCD POV and existing assignments retain their saved action. A transient missing-sky safeguard helps reduce brief black flashes in camera feeds. The existing Faithless Messiah LCD artwork keeps its resource identity and has a shorter name.
 - **X-34-GT Landspeeder blueprint.** The creator's desert vehicle adds larger propulsion pods and a G.H.O.S.T. Plate suspension. Its exported blueprint, icon and description ship in the package, alongside FLC04-HC. See the [compact vehicle guide](COMPACT-VEHICLE-GUIDE.md).
+
+- **Yard Truck – FI-YT02-0GCM blueprint.** The saved 132-block cargo-handling craft completes the bundled freight setup. All three blueprints install automatically with the bundled launcher.
+- **Package inventory.** The [complete block and blueprint inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md) lists 37 block definitions by original and resized designs, plus all three blueprints.
 
 #### Upgrade and verification
 

@@ -2,7 +2,9 @@
 
 Faithless Industries 1.2.3 expands the quarter-meter and half-meter vehicle-building options for speeders, motorcycles and compact utility craft. It also includes three saddle seats and integrated propulsion assemblies. These blocks use the game's usual placement, terminal, piloting, and resource-distribution controls.
 
-## Saddle seats
+## Saddle seats (Alpha)
+
+The three functional seat models remain alpha until their final skins and visual finish are complete.
 
 - **Sport Saddle Seat**: slim quarter-meter chassis with a center-mounted handlebar pedestal and forward-leaning rider posture.
 - **Sport Saddle Seat Twin Bar**: alternate Sport Saddle with independent L-shaped bar supports and an open center.

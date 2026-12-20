@@ -11,6 +11,7 @@ Faithless Industries develops gameplay mods and tools for Space Engineers 2. Thi
 - [Read the G.H.O.S.T. Plate operator and integration guide](Faithless%20Industries/GHOST-PLATE-GUIDE.md)
 - [Read the POV LCD camera guide](Faithless%20Industries/POV-LCD-GUIDE.md)
 - [Read the compact vehicle and propulsion guide](Faithless%20Industries/COMPACT-VEHICLE-GUIDE.md)
+- [Read the complete block and blueprint inventory](Faithless%20Industries/BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md)
 - [Browse GitHub Releases](https://github.com/faithlessmessiah/space-engineers-2/releases)
 
 Extract the ZIP and run **Start Faithless Industries.cmd** with Space Engineers 2 closed.
