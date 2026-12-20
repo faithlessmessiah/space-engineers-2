@@ -2,6 +2,52 @@
 
 [Player guide](README.md)
 
+## 1.2.3 · December 20, 2026
+
+Expanded GHOST surface handling, cockpit cameras, compact vehicles, building blocks, and the bundled blueprint library.
+
+#### GHOST Plates and cargo operations
+
+- **Moving ship surfaces.** GHOST Plates detect independent moving grids as well as static grids and terrain. Clearance braking, lateral dampening, yaw damping and parking use the deck's local motion. Own-grid and physically attached grid surfaces are excluded, including mechanical joints, connected connectors and magnetic locks.
+- **Surface Attraction.** Select Off, Zero G or All Conditions, with adjustable Attraction Strength from 0–10. The field pulls the craft carrying the plate toward a sensed surface, within GEL Reach and above the selected target. Pull acts through the craft's center of mass. Pull Dampening is enabled by default and controls the distance taper. Turning it off maintains a stronger final docking pull while approach-speed limiting still applies.
+- **Zero GEL Thickness.** A zero-meter target allows a pull-only docking approach without repulsive lift or approach braking. The landing gear or connector completes the final capture.
+- **Parking in space.** Lower on Park can draw the craft toward the surface when attraction is enabled in zero gravity. While lowering, it blocks manual thrust until the pilot cancels Park or the craft settles and locks. Park settling uses surface-relative velocity for moving decks.
+- **Operational lighting and defaults.** Powered plates retain a faint blue glow while coupled to a surface, even at low lift. New plates use the size-specific clearance and reach values, Face Offset 0, and Plate Inertial Dampening 1. The GHOST search name removes punctuation. The plate's internal toolbar is hidden, while cockpit toolbar actions remain available.
+- **Docking uses.** Near-surface inertial dampening helps control the glide along a deck in zero gravity, and the field can provide adjustable bump protection or surface adhesion during precise approaches. See the [GHOST Plate guide](GHOST-PLATE-GUIDE.md).
+- **Lift performance and reliability.** Identically aligned plates on the same grid can share a load-distribution calculation within each simulation tick. Corrected lift loss at valid minimum Reach, legacy gyro defaults, and a false thrust-overload warning when operating on plate support.
+
+#### POV camera, cockpit and LCD improvements
+
+- **Set or Cycle Night Vision.** A single Set action offers Off, Green and White. The Cycle action steps through those modes. On standalone displays, Cycle has no redundant screen argument. Cockpits and seats use a named display selection for these actions.
+- **Improved terminal and toolbar controls.** POV camera settings use standard terminal sizing and spacing. The night-vision action controls use named dropdowns. The shared toolbar drag-and-drop path was corrected for empty-slot assignments.
+- **Extra Large camera title and alternate title.** An additional title size is available. When Show Camera Title is on and a source is unavailable, the screen uses the configurable **Alt Title**, defaulting to **No Video Feed...**. The title retains its selected position and size.
+- **Animated characters on live POV displays.** Character bodies are included in the dedicated POV render path. Corner LCD titles fall back to their default font when the saved font cannot be resolved.
+- **Alt free look in Ship mode.** Hold Alt while piloting from a POV Controller or POV Connector to look around without steering the ship with the mouse, then release to resume normal steering.
+- **Faithless Industries display artwork.** Two high-resolution choices are provided in the native Text and Image library. Faithless Messiah, the wordless bust artwork, supports text overlays, while the full-color Faithless Industries logo includes its original lettering. See the [LCD camera guide](POV-LCD-GUIDE.md).
+- **Display and controls reliability.** LCD settings persist even when every camera source is removed, interrupted static frames can retry, idle camera textures are released, and detached machinery and weapons stop accepting commands. Deferred toolbar operations are scoped to their originating game session.
+
+#### New blocks, blueprint and launch experience
+
+- **POV Camera 0.25 m.** A dedicated camera using the stock sensor model, found in the POV Controls stack. Supports live LCD feeds, Enter POV, free look and zoom. Its recipe adds one Glass to the stock sensor recipe. See the [camera guide](POV-CAMERA-GUIDE.md).
+- **Magnetic Plate 0.25 m.** Adds a single-cell magnetic plate for compact docking, latches, and cargo capture using the stock magnetic locking and status controls. See the [magnetic plate guide](MAGNETIC-LOCK-GUIDE.md).
+- **Quarter-meter mechanical blocks.** Adds native-style **Hinge 0.25 m** and **Rotor 0.25 m** with matching heads and scaled stock geometry. Corrects the piston title and size selector to **Piston 0.25 m**. See the [hinge and rotor guide](QUARTER-METER-JOINTS-GUIDE.md) and [piston guide](QUARTER-METER-PISTON-GUIDE.md).
+- **FLC04-HC cargo container blueprint.** The optional blueprint bundles four corner-mounted GHOST Plates and four POV Connectors for yard-truck handling and on-demand visibility around the load. The bundled launcher adds it to the local blueprint library. Manual import instructions are in the package’s `Blueprints` folder.
+- **Neural Link Flight Seat.** The Control Chair has a new name and an in-universe explanation for its open design. A neural link connects pilot and ship. Existing builds keep the same seat, with standard piloting controls, flight HUD, and toolbar. See the [seat guide](CONTROL-CHAIR-GUIDE.md).
+
+#### Compact vehicles, propulsion and blueprints
+
+- **Sport Saddle Seat and Sport Saddle Seat Twin Bar.** Quarter-meter sport seat body with two handlebar layouts, custom rider posture, and native flight controls. The half-meter-wide **Cruiser Saddle Seat** uses an upright rider posture and swept-back handles. The cockpit toolbar copy includes GHOST Plate configurations.
+- **Compact propulsion.** Adds 0.5 m atmospheric and ion thrusters, a 1.5 m atmospheric thruster with centered two-by-three side mounting patches, and three integrated multidirectional ion/atmospheric assemblies. The compact blocks provide additional options for narrow vehicle designs.
+- **Building blocks.** Adds quarter-meter batteries, gyroscopes and spotlights, a half-meter crate, a compact barrel, and six half-meter curved glass variants.
+- **Grid speed limit.** The cockpit and saddle terminal expose the game's per-grid speed value when speed limiting is enabled.
+- **LCD refinements.** The toolbar action is now named Cycle LCD POV and existing assignments retain their saved action. A transient missing-sky safeguard helps reduce brief black flashes in camera feeds. The existing Faithless Messiah LCD artwork keeps its resource identity and has a shorter name.
+- **X-34-GT Landspeeder blueprint.** The creator's desert vehicle adds larger propulsion pods and a G.H.O.S.T. Plate suspension. Its exported blueprint, icon and description ship in the package, alongside FLC04-HC. See the [compact vehicle guide](COMPACT-VEHICLE-GUIDE.md).
+
+#### Upgrade and verification
+
+- Extract the new release to a separate directory and launch with the updated bundled launcher. Existing world copies retain their native block identities and saved settings. Newly placed blocks receive the new defaults.
+- The compact vehicle blocks and integrated thrusters are included as developing features. Use a test grid for unfamiliar blocks and check placement, direction and power demand. A hard or high-speed landing can exceed the available GHOST clearance, power or corrective force. The bundled X-34-GT is exported from in-game driving tests.
+
 ## 1.2.2
 
 Faithless Industries 1.2.2 improves night camera feeds, adds a quarter-meter piston, and makes G.H.O.S.T. lift easier to monitor from the seat and from outside. See the [player guide and feature list](README.md#features-and-guides) for setup and examples.

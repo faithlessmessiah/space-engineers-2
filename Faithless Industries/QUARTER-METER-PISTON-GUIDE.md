@@ -4,7 +4,7 @@ The **Quarter-Meter Piston** is a compact linear actuator sized to move a quarte
 
 ## Place and operate it
 
-1. Search for **Quarter-Meter Piston** in the build menu. Place the base on one cell with the head facing the intended direction of travel.
+1. Search for **Piston 0.25 m** in the build menu. Place the base on one cell with the head facing the intended direction of travel.
 2. Attach the moving block to the head. In the piston’s terminal, set a low velocity and travel limits that fit the mechanism.
 3. Extend and retract it first with no load. Check that the base holds on the intended cell and that the head and moving block have clearance throughout the stroke before adding the working load.
 4. For seated operation, assign the piston to an axis on a [POV Controller](POV-CONTROLLER-GUIDE.md#mechanical-axes) or to a [Control Junction](CONTROL-JUNCTION-GUIDE.md). Use **Shift** for half-speed positioning.

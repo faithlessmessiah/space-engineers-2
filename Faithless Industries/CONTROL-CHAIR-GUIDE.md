@@ -1,8 +1,8 @@
-# Control Chair
+# Neural Link Flight Seat
 
-The open **Control Chair** gives compact builds the piloting controls, flight HUD, and toolbar of a stock control seat. Use it where an enclosed cockpit would block a tool or take up needed bridge space.
+The **Neural Link Flight Seat**, previously called the **Control Chair**, is Faithless Industries’ open pilot seat. In-universe, the chair links the pilot directly to the ship, which is why it has no hand controls. In play, it uses the standard flight controls, cockpit HUD, and seat toolbar. Use it where an enclosed cockpit would block a tool or take up needed bridge space. Its build-menu name distinguishes it from Keen’s stock **Flight Seat**.
 
-1. Search the build menu for **Control Chair** under **Control → Cockpits**. Place the 1.5 m chair facing forward on a powered grid with your usual flight or driving controls.
+1. Search the build menu for **Neural Link Flight Seat** under **Control → Cockpits**. Place the 1.5 m seat facing forward on a powered grid with your usual flight or driving controls.
 2. Sit in the chair to steer with the standard controls. The normal cockpit HUD is available in first and third person.
 3. Open the seated toolbar configuration with **G** and add block actions as you would in a cockpit. Toolbar slots are configured on each seat.
 

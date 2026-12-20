@@ -10,7 +10,7 @@
 Set **Control** in the controller’s terminal to choose how **Enter POV** behaves. Both settings use the controller’s viewpoint.
 
 - **Custom** uses your assigned mechanical axes and the POV Controller’s own toolbar. Leave the assignments empty for a camera-only setup. Hold **Alt** and move the mouse for free look, double-tap **Alt** to recenter, or press **K** to open the active controller’s Control Panel.
-- **Ship** uses the normal cockpit flight controls while you look through the POV Controller. The seat toolbar stays available. Under **Control Orientation**, choose **Ship** to fly relative to the cockpit or **Controller** to fly relative to the camera. For example, with a right-facing controller and **Controller** selected, pressing forward moves the ship toward the right-facing view.
+- **Ship** uses the normal cockpit flight controls while you look through the POV Controller. The seat toolbar stays available. Under **Control Orientation**, choose **Ship** to fly relative to the cockpit or **Controller** to fly relative to the camera mount. For example, with a right-facing controller and **Controller** selected, pressing forward moves the ship toward the right-facing mount. Hold **Alt** and move the mouse to look around without steering the ship. Thrust still follows the selected orientation. Release **Alt** to resume mouse steering, or double-tap it to recenter the view.
 
 ### Operate a controller from the cockpit with Control Only
 

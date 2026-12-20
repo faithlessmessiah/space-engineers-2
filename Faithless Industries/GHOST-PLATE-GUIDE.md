@@ -1,6 +1,6 @@
 # G.H.O.S.T. Plate operator and integration guide
 
-*Faithless Industries 1.2.2 · By Faithless Messiah*
+*Faithless Industries 1.2.3 · By Faithless Messiah*
 
 ## A suspension system for ships that work close to the surface
 
@@ -20,9 +20,11 @@ In the game, each plate measures four corner gaps and applies repulsive force al
 
 These are force ratings and setting limits. Each plate has a **4 MW** electrical input cap, and the grid must be able to deliver that power alongside propulsion and other loads. The same load at a larger gap generally costs more to support. As a reference, holding **100 kN at a 2.5 m gap** requests about **58 kW** in steady hover, including the **2 kW** standby draw. At the same gap, a large plate can deliver about **7,100 kN** at its own 4 MW cap in the steady-state model. Actual support depends on the gap, motion, corner contact, orientation, and power allocation.
 
+When using the adjustable grid speed limit from a cockpit or saddle, begin with a low limit and verify battery discharge power under repeated corrections. A vertical rear plate may use only standby power during ordinary driving and engage only when terrain enters its outward sensing direction.
+
 ## Install and commission
 
-1. Launch Faithless Industries and open a single-player world or a copy of a save. Search the build menu for **G.H.O.S.T. Plate** and select a size. Fit the working face toward the surface you want to follow. For the first test, mount a plate near the loaded center of mass, facing down toward flat terrain.
+1. Launch Faithless Industries and open a single-player world or a copy of a save. Search the build menu for **GHOST Plate** and select a size. Fit the working face toward the surface you want to follow. For the first test, mount a plate near the loaded center of mass, facing down toward flat terrain.
 2. Power the craft and turn the plate on. Start with the placement defaults below and **Follow Surface**. Approach slowly and allow the craft to settle. Check actual clearance at the lowest part of the hull and look at the terminal electricity readout.
 3. For a larger or unevenly loaded hull, spread aligned plates around its working center of mass and keep their initial target gaps equal. Recheck after adding cargo or moving batteries. Mount some downward-facing lift near the nose if the first uphill transition closes the front clearance. If you recess a plate, account for the hull extending beyond its sensing face.
 4. Test at low speed on flat terrain, then on a gentle incline. Increase speed gradually while watching clearance and grid output. At a crest the terrain can fall out of reach, and the next landing depends on how quickly the field reacquires it and how much force and power are available. Retain conventional flight controls for maneuvers and recovery.
@@ -37,7 +39,7 @@ New plates start with the following GEL Thickness and GEL Reach settings.
 
 Every new plate starts with **Plate Inertial Dampening** at **1** and **Face Offset** at **0 m**. Existing plates keep their saved flight settings.
 
-- **GEL Thickness** sets the target gap from the sensing origin. Raise it to give a low hull more room, and check the electrical load again. If it dips below target during a hard approach, compare the plate’s electricity readout and the clearance at the actual hull.
+- **GEL Thickness** sets the target gap from the sensing origin. Set it to **0 m** for docking with Surface Attraction and no repulsive lift or approach braking on that plate. Raise it to give a low hull more room, and check the electrical load again. If it dips below target during a hard approach, compare the plate’s electricity readout and the clearance at the actual hull.
 - **GEL Reach** sets the maximum sensing distance. Reach must be at least **0.5 m** greater than Thickness. More Reach gives the plate a larger sensing envelope along its face. The separate forward probe has its own speed-dependent range.
 - **Face Offset** shifts where the corner sensors measure the gap along the plate’s facing. Use it to account for a recessed mount, then check physical hull clearance. A large offset can move the sensing origin beyond a nearby surface.
 - **Plate Inertial Dampening** adds sideways braking and gentler yaw damping as you release the controls. Start at **0** and increase it a little at a time if the craft drifts or keeps turning. This is separate from the ship’s stock inertial dampeners and Firm’s automatic vertical braking.
@@ -46,9 +48,29 @@ Every new plate starts with **Plate Inertial Dampening** at **1** and **Face Off
 
 Select multiple plates or save them as a block group to adjust a common setting. Group sliders use the range shared by the selected sizes. Changing one setting preserves the other per-plate values. To carry an entire setup over, use the terminal’s **Copy Block Settings** on a source plate, then **Paste Block Settings** on the destination plate or group. Destination limits still apply.
 
+### Zero-gravity damping and docking
+
+In zero gravity, a powered G.H.O.S.T. Plate with **Plate Inertial Dampening** above zero can slow sideways drift along its face after you release the movement and rotation controls. It needs to detect a suitable surface within **GEL Reach**. With at least two corners detecting the surface, the plate can also damp yaw. Beyond reach, the plate provides no damping. The ship’s stock inertial dampeners operate independently.
+
+For a horizontal approach in zero gravity, fly over a docking deck with the plates facing down and parallel to the deck. Use forward thrust to start the approach, then release the controls. Once the deck is within **GEL Reach**, the plates can slow your forward glide because it runs along the face of the plates. The same damping helps settle cross-deck drift as you line up the connector. In a test rig, you can disable the other thrusters so the plate’s braking is easier to see. Use the connector to secure the ship.
+
+### Moving cargo decks
+
+An independent carrier ship's deck can serve as a surface, even while it travels or turns. With the plates facing the deck, hover clearance and surface attraction work within GEL Reach, and plate inertial dampening responds to drift relative to the deck. Park also measures settling speed relative to that deck. The plates ignore their own grid and other grids physically attached to it, including mechanical joints, connected connectors and locked magnetic plates. Release those attachments before using the field to reposition a load. For a free-floating cargo test, disable the cargo ship's stock thruster dampeners so they do not oppose the carrier's motion.
+
+### Surface Attraction
+
+**Surface Attraction** defaults to **Off**. Select **Zero G** to allow a pull when there is no local gravity, or **All Conditions** to allow it in both zero gravity and gravity. While either mode is selected, **Attraction Strength** sets the pull on a **0–10** scale, starting at **2**. Zero disables the pull.
+
+The pull moves the craft carrying the plate toward a detected surface, such as an asteroid, station deck or independent ship, when the gap is above **GEL Thickness** and inside **GEL Reach**. Mount the plate on the approaching ship and point it at the dock. It ramps up as you drift away from the target gap, fades near the reach limit, and eases off if the gap is already closing quickly. Over a docking deck, this can bring you back toward your target clearance. **Plate Inertial Dampening** handles drift along the deck.
+
+**Pull Dampening** is **On** by default and uses that distance taper. Turn it **Off** for a firmer pull across the whole sensing gap, including the last few centimeters of a **0 m GEL Thickness** docking approach. The pull still eases off if you are closing too fast and stops at the target gap or outside GEL Reach. This setting only changes Surface Attraction.
+
+To switch attraction during flight, add **Toggle Surface Attraction** from a plate or plate group to the pilot-seat toolbar. It switches between **Off** and each plate’s last enabled mode. If a plate has never used attraction, the toggle starts in **Zero G**.
+
 ### Plate lighting
 
-All plates use the built-in lighting preset, including plates already placed in a saved world. Each size scales its halo to the plate face. A faint blue patch appears while a powered plate senses a surface within **GEL Reach**. When a plate adds lift to correct its height, the blue fades toward white and the soft edge briefly expands and contracts. Once the correction subsides, the patch settles back toward blue. When the plate loses the surface, the light fades away.
+All plates use the built-in lighting preset, including plates already placed in a saved world. Each size scales its halo to the plate face. A powered plate keeps a faint blue halo and ground patch while it senses a surface within **GEL Reach**, including at equilibrium or while parked. When a plate adds lift to correct its height, the ground patch fades toward white and its soft edge briefly expands and contracts. Once the correction subsides, the patch settles back toward blue. When the plate loses the surface, the halo switches off and the ground light fades away.
 
 Use the light as a quick visual cue when filming or checking a hovercraft from outside. A plate can glow blue while carrying steady lift. A short, whiter pulse shows a height correction, for example when crossing a rise or a dip. For a numerical reading, use the HUD marker.
 
@@ -66,15 +88,15 @@ With the same GEL Thickness and Reach, a lower-mounted plate or a plate with a l
 
 ## Recall settings from the cockpit toolbar
 
-1. Sit in the pilot seat or Control Chair and press **G** to configure the grid toolbar. Drag a G.H.O.S.T. Plate or a group containing only G.H.O.S.T. Plates to a slot.
+1. Sit in the pilot seat or Neural Link Flight Seat and press **G** to configure the grid toolbar. Drag a G.H.O.S.T. Plate or a group containing only G.H.O.S.T. Plates to a slot.
 2. Choose a **Set** action for GEL Thickness, GEL Reach, Face Offset, Plate Inertial Dampening, near-surface gyro Pitch or Roll, or Lower on Park. Enter the value to store with that slot. For leveling, choose **Follow Surface**, **Blended Leveling**, or **Level to Gravity** directly.
 3. Press the slot while seated to apply the stored setting. For example, assign **Set GEL Thickness (m)** twice, once at **1 m** for a dock approach and once at **2 m** for uneven ground. A thickness preset still needs the existing Reach to be at least **0.5 m** greater. For a taller setup, recall the longer Reach before the taller Thickness. Plate size limits apply when a preset runs, including on mixed-size G.H.O.S.T. groups.
 
 ## Park and release
 
 1. Approach a surface within reach and slow down. The Ghost Plate **Park** prompt appears when the craft is at **1 km/h or slower**, rotating slowly, and has settled for about a quarter second. You can also press **P** or your remapped Park command early to arm it.
-2. With **Lower on Park** off, the plates lock the craft at the current hover gap when it settles. With it on, the craft descends toward the sensed surface before locking. Wait for the cockpit’s parked indicator before treating the craft as held.
-3. Press the same Park command again to release the lock and resume flying at the configured target gap.
+2. With **Lower on Park** off, the plates lock the craft at the current hover gap when it settles. With it on, gravity lowers the craft as before. In zero gravity, select **Zero G** or **All Conditions** under **Surface Attraction** and set **Attraction Strength** above zero. The plates then draw the craft toward the surface before locking. With pull disabled in zero gravity, a plate set to Lower on Park will neither descend nor lock. Wait for the cockpit’s parked indicator before treating the craft as held.
+3. During the zero-G descent, Park blocks manual thrust input so you can’t fly away while the plate is settling. Press the same Park command again to cancel the descent or release the lock and resume flying at the configured target gap.
 
 ## Trigger actions when plates find or lose a surface
 

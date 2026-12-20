@@ -1,26 +1,33 @@
 # Faithless Industries for Space Engineers 2
 
-**Latest release: 1.2.2** · December 14, 2026
+**Latest release: 1.2.3** · December 20, 2026
 
 Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to help you see and control more of your ship from a single seat. Use it to look down a salvage arm, operate connected machinery, or coordinate your ship's weapons through the same cockpit toolbar.
 
 ## Features and guides
 
-- **[G.H.O.S.T. Plates](GHOST-PLATE-GUIDE.md)** · Since 1.2.0. Hover, brake toward a working gap, and park along terrain or fixed surfaces. Three sizes, four-corner sensing, leveling modes, and toolbar presets help tune anything from a scout sled to a cargo platform. In 1.2.2, the built-in lighting shows surface contact and lift corrections, detailed HUD titles show delivered lift, and **Sensor Active** can signal loss of surface.
-- **[Control Chair](CONTROL-CHAIR-GUIDE.md)** · Since 1.2.0. Pilot a compact open cockpit using the stock flight controls, cockpit HUD, and seat toolbar. Use it for an open bridge or small rover cab.
+- **[GHOST Plates](GHOST-PLATE-GUIDE.md)** · Since 1.2.0. Hover, brake toward a working gap, and park along terrain or fixed surfaces. Three sizes, four-corner sensing, leveling modes, and toolbar presets help tune anything from a scout sled to a cargo platform. In 1.2.2, the built-in lighting shows surface contact and lift corrections, detailed HUD titles show delivered lift, and **Sensor Active** can signal loss of surface.
+- **[Surface Attraction and moving cargo decks](GHOST-PLATE-GUIDE.md#surface-attraction)** · New in 1.2.3. Tune an optional pull toward an independent stationary or moving surface, use zero clearance for final capture, and damp drift relative to the carrier deck. Keep the crate's own grid and attached components outside the sensing path.
+- **[Neural Link Flight Seat](CONTROL-CHAIR-GUIDE.md)** · Originally released as the Control Chair in 1.2.0. Pilot a compact open cockpit using the stock flight controls, cockpit HUD, and seat toolbar. In-universe, the neural link explains the absence of hand controls.
 - **[Live POV feeds on existing LCDs](POV-LCD-GUIDE.md)** · Since 1.2.1. Put cameras on a tool, docking face, or blind spot and route each to its own screen. Adjust frame rate, resolution, rotation, brightness, and titles. The display retains its last camera frame during updates to neighboring cockpit screens.
 - **[LCD cycling, night vision, and headlights](POV-LCD-GUIDE.md#night-vision-and-headlights)** · New in 1.2.2. Set a separate camera change interval for each screen. At night, choose a normal color view, Green Phosphor, or cool White Phosphor. A timer, Event Controller, or toolbar can set the mode for a specific screen. Headlights illuminate the camera view with a smoother beam.
+- **[LCD controls and display artwork](POV-LCD-GUIDE.md#picture-controls-and-camera-titles)** · New in 1.2.3. Set or cycle night vision from named cockpit displays or standalone LCDs, choose Extra Large camera titles, give unavailable feeds custom alternate titles, and select two Faithless Industries images in the native image library.
 - **[POV Controller](POV-CONTROLLER-GUIDE.md)** · Set up a remote camera and map mouse or keyboard inputs to mechanical axes. **Control Only**, added in 1.2.1, gives you those controls without leaving the cockpit view. Hold **Alt** for free look. In 1.2.2, **Lock on Stop** can hold a joint after you leave the seat.
+- **[POV Camera 0.25 m](POV-CAMERA-GUIDE.md)** · New in 1.2.3. Add a compact, dedicated camera for live LCD feeds and direct remote viewing, with free look and zoom.
 - **[Control Junction](CONTROL-JUNCTION-GUIDE.md)** · Coordinate several hinges, rotors, or pistons with one action. Use the mouse buttons to move the group in either direction, or **Shift** for slower positioning. In 1.2.2, the automatic hold can continue after you leave the seat.
 - **[POV Connector](POV-CONNECTOR-GUIDE.md)** · Use the 0.5 m or 1.5 m connector’s docking-face camera for a straight-on approach. Choose ship-relative or connector-relative controls, or feed the view to an LCD.
 - **[Magnetic plate lock status](MAGNETIC-LOCK-GUIDE.md)** · Since 1.2.1. Trigger an action when a magnet actually grips or releases. Use the stock Event Controller to update an LCD when the first crane magnet locks and the last one releases.
+- **[Magnetic Plate 0.25 m](MAGNETIC-LOCK-GUIDE.md)** · New in 1.2.3. Fit native magnetic locking into a single quarter-meter mounting cell for small latches, cargo handling, and docking.
 - **[Quarter-Meter Piston](QUARTER-METER-PISTON-GUIDE.md)** · New in 1.2.2. Fit a compact actuator into a single quarter-meter cell to move a matching block in a latch, sensor mount, or small tool head.
+- **[Quarter-Meter Hinges and Rotors](QUARTER-METER-JOINTS-GUIDE.md)** · New in 1.2.3. Build compact articulated arms, sensor mounts, and rotating tools with matching quarter-meter heads and native mechanical controls.
+- **FLC04-HC cargo container** · New in 1.2.3. Four compact GHOST Plates and four POV Connectors equip the freight container for yard handling and visibility. The bundled launcher installs the included blueprint on first use. The package includes manual import instructions.
+- **[Compact vehicles and propulsion](COMPACT-VEHICLE-GUIDE.md)** · New in 1.2.3. Sport and Cruiser saddles, integrated thrusters, smaller vehicle blocks and curved windows. Includes the X-34-GT Landspeeder blueprint.
 - **[Weapons Junction](WEAPONS-JUNCTION-GUIDE.md)** · Operate a group from the seat or a POV Controller. Save an order for sequential fire, or use the reload options to manage the group.
 
 ### Use the features together
 
 - **Crane and salvage rig.** Use **Control Only** to work the arm, keep a tool view fixed on one LCD, and show confirmed magnetic lock status on a second display.
-- **Rover or hovercraft.** Use the Control Chair to pilot, assign separate forward and docking feeds, and read the G.H.O.S.T. HUD percentages and ground glow as weight shifts over a rise.
+- **Rover or hovercraft.** Use the Neural Link Flight Seat to pilot, assign separate forward and docking feeds, and read the G.H.O.S.T. HUD percentages and ground glow as weight shifts over a rise.
 - **Low-light docking.** Use the connector view on a dedicated screen and assign a toolbar action to switch its phosphor mode. Keep the forward screen in normal color.
 
 See the [release notes](RELEASE-NOTES.md) for the full changes by version.
@@ -31,7 +38,7 @@ See the [release notes](RELEASE-NOTES.md) for the full changes by version.
 
 The launcher runs a native plugin with your Windows account’s permissions. Use a download you trust. These instructions cover single-player worlds. Make a backup or copy of an existing world before opening it with a new release.
 
-1. [Download Faithless Industries 1.2.2](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.2/Faithless-Industries-1.2.2.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
+1. [Download Faithless Industries 1.2.3](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.3/Faithless-Industries-1.2.3.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
 2. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together. The included `version.txt` identifies the package you extracted.
 
 Choose how you want to launch.
@@ -45,6 +52,8 @@ Choose how you want to launch.
 
 1. Leave Steam running and double-click **Start Faithless Industries.cmd** from the extracted folder. The launcher locates the Steam installation and loads the plugin and bundled block content for that session. Use it each time you want to play with the mod.
 2. Start with a new single-player world or a copy of an existing save. Open the build menu and search for the blocks by name. The POV and junction blocks are under **Automation → Controllers**.
+
+The bundled launcher adds the FLC04-HC cargo container and X-34-GT Landspeeder blueprints to your local blueprint library on first launch. For manual import when starting through the Prototype Hub, see `Blueprints/README.md` in the extracted package.
 
 ### Launch through Keen’s Prototype Hub
 
