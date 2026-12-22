@@ -37,7 +37,7 @@ Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to 
 - **[Magnetic plate lock status](MAGNETIC-LOCK-GUIDE.md)** · Since 1.2.1. Trigger an action when a magnet actually grips or releases. Use the stock Event Controller to update an LCD when the first crane magnet locks and the last one releases.
 - **[Weapons Junction](WEAPONS-JUNCTION-GUIDE.md)** · Operate a group from the seat or a POV Controller. Save an order for sequential fire, or use the reload options to manage the group.
 
-### Alpha saddle seats
+### Saddle Seats - Alpha Build
 
 ![Sport, Sport Twin Bar and Cruiser saddle seats, all Alpha](images/features/alpha-saddles.jpg)
 
