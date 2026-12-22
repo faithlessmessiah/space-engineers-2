@@ -1,30 +1,86 @@
 # Faithless Industries for Space Engineers 2
 
-**Latest release: 1.2.3** · December 20, 2026
+**Latest release: [1.2.3](https://github.com/faithlessmessiah/space-engineers-2/releases/latest)** · December 20, 2026
 
 Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to help you see and control more of your ship from a single seat. Use it to look down a salvage arm, operate connected machinery, or coordinate your ship's weapons through the same cockpit toolbar.
 
 ## Features and guides
 
+34 released add-on block definitions, including 13 original blocks and 21 resized stock blocks, plus three bundled blueprints. This gallery follows the latest public release. [See the complete inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md).
+
+### G.H.O.S.T. Plates and surface operations
+
+![The three released G.H.O.S.T. Plates: 0.5 m, 1.5 m and 2.5 m](images/features/ghost-plates.jpg)
+
 - **[GHOST Plates](GHOST-PLATE-GUIDE.md)** · Since 1.2.0. Hover, brake toward a working gap, and park along terrain or fixed surfaces. Three sizes, four-corner sensing, leveling modes, and toolbar presets help tune anything from a scout sled to a cargo platform. In 1.2.2, the built-in lighting shows surface contact and lift corrections, detailed HUD titles show delivered lift, and **Sensor Active** can signal loss of surface.
 - **[Surface Attraction and moving cargo decks](GHOST-PLATE-GUIDE.md#surface-attraction)** · New in 1.2.3. Tune an optional pull toward an independent stationary or moving surface, use zero clearance for final capture, and damp drift relative to the carrier deck. Keep the crate's own grid and attached components outside the sensing path.
+
+### Cockpit cameras, live LCDs and flight seat
+
+![Neural Link Flight Seat, POV Camera and POV Connector product views](images/features/pov-hardware.jpg)
+
+![In-game cockpit with multiple live camera displays](images/features/live-pov-lcds.jpg)
+
 - **[Neural Link Flight Seat](CONTROL-CHAIR-GUIDE.md)** · Originally released as the Control Chair in 1.2.0. Pilot a compact open cockpit using the stock flight controls, cockpit HUD, and seat toolbar. In-universe, the neural link explains the absence of hand controls.
 - **[Live POV feeds on existing LCDs](POV-LCD-GUIDE.md)** · Since 1.2.1. Put cameras on a tool, docking face, or blind spot and route each to its own screen. Adjust frame rate, resolution, rotation, brightness, and titles. The display retains its last camera frame during updates to neighboring cockpit screens.
 - **[LCD cycling, night vision, and headlights](POV-LCD-GUIDE.md#night-vision-and-headlights)** · New in 1.2.2. Set a separate camera change interval for each screen. At night, choose a normal color view, Green Phosphor, or cool White Phosphor. A timer, Event Controller, or toolbar can set the mode for a specific screen. Headlights illuminate the camera view with a smoother beam.
 - **[LCD controls and display artwork](POV-LCD-GUIDE.md#picture-controls-and-camera-titles)** · New in 1.2.3. Set or cycle night vision from named cockpit displays or standalone LCDs, choose Extra Large camera titles, give unavailable feeds custom alternate titles, and select two Faithless Industries images in the native image library.
-- **[POV Controller](POV-CONTROLLER-GUIDE.md)** · Set up a remote camera and map mouse or keyboard inputs to mechanical axes. **Control Only**, added in 1.2.1, gives you those controls without leaving the cockpit view. Hold **Alt** for free look. In 1.2.2, **Lock on Stop** can hold a joint after you leave the seat.
 - **[POV Camera 0.25 m](POV-CAMERA-GUIDE.md)** · New in 1.2.3. Add a compact, dedicated camera for live LCD feeds and direct remote viewing, with free look and zoom.
-- **[Control Junction](CONTROL-JUNCTION-GUIDE.md)** · Coordinate several hinges, rotors, or pistons with one action. Use the mouse buttons to move the group in either direction, or **Shift** for slower positioning. In 1.2.2, the automatic hold can continue after you leave the seat.
 - **[POV Connector](POV-CONNECTOR-GUIDE.md)** · Use the 0.5 m or 1.5 m connector’s docking-face camera for a straight-on approach. Choose ship-relative or connector-relative controls, or feed the view to an LCD.
+
+### Remote operation and automation
+
+![Crane operation from a cockpit with live POV displays](images/features/remote-operation.jpg)
+
+- **[POV Controller](POV-CONTROLLER-GUIDE.md)** · Set up a remote camera and map mouse or keyboard inputs to mechanical axes. **Control Only**, added in 1.2.1, gives you those controls without leaving the cockpit view. Hold **Alt** for free look. In 1.2.2, **Lock on Stop** can hold a joint after you leave the seat.
+- **[Control Junction](CONTROL-JUNCTION-GUIDE.md)** · Coordinate several hinges, rotors, or pistons with one action. Use the mouse buttons to move the group in either direction, or **Shift** for slower positioning. In 1.2.2, the automatic hold can continue after you leave the seat.
 - **[Magnetic plate lock status](MAGNETIC-LOCK-GUIDE.md)** · Since 1.2.1. Trigger an action when a magnet actually grips or releases. Use the stock Event Controller to update an LCD when the first crane magnet locks and the last one releases.
+- **[Weapons Junction](WEAPONS-JUNCTION-GUIDE.md)** · Operate a group from the seat or a POV Controller. Save an order for sequential fire, or use the reload options to manage the group.
+
+### Alpha saddle seats
+
+![Sport, Sport Twin Bar and Cruiser saddle seats, all Alpha](images/features/alpha-saddles.jpg)
+
+- Sport Saddle Seat, Sport Saddle Seat Twin Bar and Cruiser Saddle Seat. All three are **Alpha** functional prototypes with native piloting controls and unfinished final skins.
+- [Compact vehicle and saddle guide](COMPACT-VEHICLE-GUIDE.md).
+
+### Rescaled blocks
+
+The following illustrations use stock-style build-menu artwork. The labels show the released sizes.
+
+#### Propulsion, power and utility
+
+![Rescaled atmospheric and ion thrusters, battery, gyroscope, spotlight and magnetic plate](images/features/propulsion-power-utility.jpg)
+
+- Atmospheric Thruster (0.5 m and 1.5 m), Ion Thruster (0.5 m), Battery, Gyroscope and Spotlight (0.25 m each).
 - **[Magnetic Plate 0.25 m](MAGNETIC-LOCK-GUIDE.md)** · New in 1.2.3. Fit native magnetic locking into a single quarter-meter mounting cell for small latches, cargo handling, and docking.
+
+#### Mechanical and storage
+
+![Quarter-meter piston, hinge and rotor, half-meter crate and compact barrel](images/features/mechanical-storage.jpg)
+
 - **[Quarter-Meter Piston](QUARTER-METER-PISTON-GUIDE.md)** · New in 1.2.2. Fit a compact actuator into a single quarter-meter cell to move a matching block in a latch, sensor mount, or small tool head.
 - **[Quarter-Meter Hinges and Rotors](QUARTER-METER-JOINTS-GUIDE.md)** · New in 1.2.3. Build compact articulated arms, sensor mounts, and rotating tools with matching quarter-meter heads and native mechanical controls.
-- **FLC04-HC cargo container** · New in 1.2.3. Four compact GHOST Plates and four POV Connectors equip the freight container for yard handling and visibility. The bundled launcher installs the included blueprint on first use. The package includes manual import instructions.
+- Crate (0.5 m) and compact Barrel (0.25 m diameter, 0.75 m height).
+
+#### Windows
+
+![Six half-meter window designs](images/features/windows.jpg)
+
+- Six 0.5 m window designs: Curved, Curved Inward Triangle, Quarter Sphere, Curved with Left Side, Curved with Right Side and Round Face.
 - **[Compact vehicles and propulsion](COMPACT-VEHICLE-GUIDE.md)** · New in 1.2.3. Sport and Cruiser saddles, resized atmospheric and ion thrusters, smaller vehicle blocks and curved windows. Includes the X-34-GT Landspeeder blueprint.
+
+### Included blueprints
+
+![Actual screenshots of X-34-GT Landspeeder, Yard Truck and FLC04-HC cargo container](images/features/blueprints.jpg)
+
+- **X-34-GT Landspeeder** · A desert explorer with G.H.O.S.T. Plate suspension and larger propulsion pods.
 - **Yard Truck – FI-YT02-0GCM** · Included blueprint for cargo handling alongside FLC04-HC.
+- **FLC04-HC cargo container** · New in 1.2.3. Four compact GHOST Plates and four POV Connectors equip the freight container for yard handling and visibility. The bundled launcher installs the included blueprint on first use. The package includes manual import instructions.
+
+The bundled launcher installs all three blueprints into the local blueprint library.
+
 - **[Full block and blueprint inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md)** · All 34 custom/resized block definitions and three blueprints. The three saddle designs are alpha.
-- **[Weapons Junction](WEAPONS-JUNCTION-GUIDE.md)** · Operate a group from the seat or a POV Controller. Save an order for sequential fire, or use the reload options to manage the group.
 
 ### Use the features together
 
