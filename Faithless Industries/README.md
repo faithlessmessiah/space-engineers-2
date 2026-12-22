@@ -1,6 +1,8 @@
 # Faithless Industries for Space Engineers 2
 
-**Latest release: [1.2.3](https://github.com/faithlessmessiah/space-engineers-2/releases/latest)** · December 20, 2026
+**Latest release: 1.2.4** · December 22, 2026
+
+[Latest release on GitHub](https://github.com/faithlessmessiah/space-engineers-2/releases/latest)
 
 Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to help you see and control more of your ship from a single seat. Use it to look down a salvage arm, operate connected machinery, or coordinate your ship's weapons through the same cockpit toolbar.
 
@@ -46,13 +48,16 @@ Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to 
 
 ### Rescaled blocks
 
-The following illustrations use stock-style build-menu artwork. The labels show the released sizes.
+The following illustrations use stock-style build-menu artwork and the revised spotlight model. The labels show the released sizes.
 
 #### Propulsion, power and utility
 
 ![Rescaled atmospheric and ion thrusters, battery, gyroscope, spotlight and magnetic plate](images/features/propulsion-power-utility.jpg)
 
 - Atmospheric Thruster (0.5 m and 1.5 m), Ion Thruster (0.5 m), Battery, Gyroscope and Spotlight (0.25 m each).
+- **Quarter-meter Spotlight visual update (1.2.4).** The nine louvers have been removed from the lamp face and the build-menu icon has been updated. The existing light controls, beam and mounting surfaces are retained.
+
+![Original and revised quarter-meter spotlight rendered from the actual block models](images/features/spotlight-comparison.jpg)
 - **[Magnetic Plate 0.25 m](MAGNETIC-LOCK-GUIDE.md)** · New in 1.2.3. Fit native magnetic locking into a single quarter-meter mounting cell for small latches, cargo handling, and docking.
 
 #### Mechanical and storage
@@ -96,7 +101,7 @@ See the [release notes](RELEASE-NOTES.md) for the full changes by version.
 
 The launcher runs a native plugin with your Windows account’s permissions. Use a download you trust. These instructions cover single-player worlds. Make a backup or copy of an existing world before opening it with a new release.
 
-1. [Download Faithless Industries 1.2.3](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.3/Faithless-Industries-1.2.3.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
+1. [Download Faithless Industries 1.2.4](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.4/Faithless-Industries-1.2.4.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
 2. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together. The included `version.txt` identifies the package you extracted.
 
 Choose how you want to launch.

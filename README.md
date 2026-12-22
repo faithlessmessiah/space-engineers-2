@@ -4,7 +4,7 @@ Faithless Industries develops gameplay mods and tools for Space Engineers 2. Thi
 
 ## Downloads and guides
 
-- [Download Faithless Industries 1.2.3 for Space Engineers 2](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.3/Faithless-Industries-1.2.3.zip)
+- [Download Faithless Industries 1.2.4 for Space Engineers 2](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.4/Faithless-Industries-1.2.4.zip)
 - [Browse the Faithless Industries folder](Faithless%20Industries/)
 - [Browse the latest illustrated Faithless Industries feature list and player guides](Faithless%20Industries/README.md)
 - [Read the release notes](Faithless%20Industries/RELEASE-NOTES.md)

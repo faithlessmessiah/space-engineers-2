@@ -1,4 +1,4 @@
-# Faithless Industries 1.2.3 — block and blueprint inventory
+# Faithless Industries 1.2.4 — block and blueprint inventory
 
 The package includes 34 distinct add-on block definitions (counting the three mechanical heads separately) and three ready-to-import blueprints. Blocks with a new gameplay purpose are listed under original blocks, even where they use a stock model as the starting point. Resized blocks retain their stock gameplay purpose.
 
@@ -30,7 +30,7 @@ All three saddles are functional prototypes. Their final skins and visual finish
 - Ion Thruster — 0.5 m
 - Battery — 0.25 m
 - Gyroscope — 0.25 m
-- Spotlight — 0.25 m
+- Spotlight — 0.25 m, louver-free lamp face (1.2.4)
 - Magnetic Plate — 0.25 m
 
 ### Mechanical blocks

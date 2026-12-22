@@ -2,6 +2,12 @@
 
 [Player guide](README.md)
 
+## 1.2.4 · December 22, 2026
+
+- **Quarter-meter Spotlight visual fix.** Removed all nine face louvers from the intact, damaged and fractured models and updated its build-menu icon. Brightness, beam, color, power and mounting behavior are retained. Existing saved blocks use the same definition. See the [illustrated feature guide](README.md#propulsion-power-and-utility).
+
+This maintenance release retains the 1.2.3 public block and blueprint inventory.
+
 ## 1.2.3 · December 20, 2026
 
 Expanded GHOST surface handling, cockpit cameras, compact vehicles, building blocks, and the bundled blueprint library.
