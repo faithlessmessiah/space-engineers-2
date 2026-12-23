@@ -7,4 +7,6 @@
 
 Switch junctions from the toolbar. Switching or leaving POV stops the previous group. With **Lock on Stop** enabled, an automatic hold remains engaged after you leave the seat, and a pending hold completes after the normal delay. Taking control and commanding movement releases the automatic hold. Start with a slow, unloaded move when commissioning a group.
 
+Use Details **Copy/Paste** between compatible junctions to transfer their settings and ordered, accessible target references.
+
 [Faithless Industries player guide](README.md)

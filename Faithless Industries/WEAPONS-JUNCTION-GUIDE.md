@@ -15,4 +15,6 @@ Both sequential modes follow **Selected Blocks** order. Select a row and use the
 
 **Idle Reload** can request one reload after 5, 10, or 15 seconds without firing while the junction is selected in POV. **Auto Reload on Empty** requests a reload for each weapon as it runs out while the others can continue. Manual reload cancels the current sequence so the next press begins with the first weapon.
 
+Use Details **Copy/Paste** between compatible junctions to transfer their settings and ordered, accessible target references.
+
 [Faithless Industries player guide](README.md)

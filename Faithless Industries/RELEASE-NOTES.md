@@ -2,6 +2,30 @@
 
 [Player guide](README.md)
 
+## 1.2.5 · December 22, 2026
+
+### Live POV cameras and LCD displays
+
+- **All Cameras.** A dynamic camera selection follows the connected ship, including newly connected and disconnected grids. Use manual Cycle LCD POV or each display's existing automatic interval.
+- **Relative Default Zoom.** Each LCD surface has a saved initial level from 0–20, with new and older unconfigured displays starting at 5. Select Camera for Zoom in Control Only, then scroll to use up to 20× optical magnification across displays viewing that camera. Each screen retains its last level during the session across control-state changes. Titles show the signed adjustment from the saved starting level, with no suffix at the default. A toolbar, timer or Event Controller can set the baseline.
+- **Independent inputs.** Zoom-camera selection keeps the active Weapons Junction available. Mouse aim, weapon firing and wheel zoom can operate together. Direct first-person POV zoom extends to 10×.
+- **Aiming Sight.** An optional source-camera setting adds a centered aiming sight to every live LCD showing that camera.
+- **Picture stability.** Preserves exposure history when changing magnification, and corrects orbital low-light exposure so the selected phosphor palette can appear in space.
+- **Details Copy/Paste.** Compatible standalone LCDs and seat displays copy camera selections, current source, per-source rotation, brightness, night vision, titles, refresh, cycling and saved zoom settings by surface. Camera references remain limited to accessible grids.
+
+### Remote operation and mechanical controls
+
+- **Move to Angle.** Rotor presets cover 0–359.9° and hinge presets 0–180° in tenths of a degree. Set several independent presets for the same joint in the terminal or toolbar, and use Stop Angle Move to cancel. Moves use Control Velocity, respect enabled limits, slow near the target, stop before reversal and restore the original lock state.
+- **Mechanical stability.** Independent yaw and pitch input and automatic locking, coordinated native constraint transitions, idle-axis stabilization, and obstruction detection reduce stalls and oscillation. A rotor with disabled limits is repaired if its effective native bounds were still finite. Manual locks remain under the operator's control. Idle controls preserve the configured velocities of unrelated actuators, including pistons.
+- **Clipboard and terminal usability.** Matching Weapons Junctions and Control Junctions copy their settings. Physical control panels initially select the attached controllable block while retaining the whole grid list. The unassigned controller prompt is now Select Control Axis….
+- **Validation.** Prior private copied-world tests exercised simultaneous turret axes, independent angle presets, lock restoration, piston velocity preservation, and obstruction handling. Native renderer shutdown and grid-replication crashes remain under investigation.
+
+### Released content
+
+- **Antenna 2 m** with 20 kW draw and a target mass of 60 kg; **Antenna (Slim Mast) 1.5 m** with 15 kW draw and a single quarter-meter mounting contact. Both use stock antenna functionality.
+- **G.H.O.S.T. Plate 2.5 m** now offers underside mounting for stacking.
+- The public inventory totals **36 block definitions and three bundled blueprints**. See the [illustrated feature list](README.md) and [complete inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md).
+
 ## 1.2.4 · December 22, 2026
 
 - **Quarter-meter Spotlight visual fix.** Removed all nine face louvers from the intact, damaged and fractured models and updated its build-menu icon. Brightness, beam, color, power and mounting behavior are retained. Existing saved blocks use the same definition. See the [illustrated feature guide](README.md#propulsion-power-and-utility).

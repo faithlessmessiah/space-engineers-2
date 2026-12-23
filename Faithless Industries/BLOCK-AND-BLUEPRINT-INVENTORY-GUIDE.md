@@ -1,6 +1,6 @@
-# Faithless Industries 1.2.4 — block and blueprint inventory
+# Faithless Industries 1.2.5 — block and blueprint inventory
 
-The package includes 34 distinct add-on block definitions (counting the three mechanical heads separately) and three ready-to-import blueprints. Blocks with a new gameplay purpose are listed under original blocks, even where they use a stock model as the starting point. Resized blocks retain their stock gameplay purpose.
+The package includes 36 distinct add-on block definitions (counting the three mechanical heads separately) and three ready-to-import blueprints. Blocks with a new gameplay purpose are listed under original blocks, even where they use a stock model as the starting point. Resized blocks retain their stock gameplay purpose.
 
 ## 1. Original blocks and new gameplay functions (13)
 
@@ -22,7 +22,7 @@ The package includes 34 distinct add-on block definitions (counting the three me
 
 All three saddles are functional prototypes. Their final skins and visual finish are still in development.
 
-## 2. Resized stock blocks (21)
+## 2. Resized stock blocks (23)
 
 ### Power, propulsion and utility
 
@@ -32,6 +32,8 @@ All three saddles are functional prototypes. Their final skins and visual finish
 - Gyroscope — 0.25 m
 - Spotlight — 0.25 m, louver-free lamp face (1.2.4)
 - Magnetic Plate — 0.25 m
+- Antenna — 2 m, 20 kW
+- Antenna (Slim Mast) — 1.5 m, 15 kW, single-cell mount
 
 ### Mechanical blocks
 

@@ -14,4 +14,13 @@ The **Hinge 0.25 m** and **Rotor 0.25 m** bring Keen's native mechanical blocks 
 
 These blocks are intended for compact mechanisms. Their smaller motor-force limits reflect the reduced dimensions. Pair each with its matching quarter-meter head.
 
+## Move to Angle
+
+Available on supported stock and quarter-meter rotors and hinges.
+
+1. Set the joint's **Control Velocity** to the desired movement speed.
+2. In the Inspector or toolbar, choose **Move to Angle (°)**. Rotors accept 0–359.9°, hinges 0–180°, in tenth-degree steps. You can assign multiple presets for the same joint.
+3. The move respects enabled limits, slows as it approaches the target, and restores its original lock state after settling. A new target requested during motion first brakes and settles the joint before reversing.
+4. Use **Stop Angle Move** or deliberate manual axis input to cancel. If a physical obstruction stops the move, clear the obstruction before retrying.
+
 [Faithless Industries player guide](README.md)

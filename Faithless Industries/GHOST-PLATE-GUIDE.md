@@ -104,4 +104,6 @@ With the same GEL Thickness and Reach, a lower-mounted plate or a plate with a l
 2. Use **Equal To**, **On**, and **Or**. The True action runs when at least one watched plate detects a surface. The False action runs when the last watched plate loses detection. Choose **And** if you instead need every watched plate to detect a surface before the True action runs.
 3. Put your warning or fallback action under **When False** and the recovery action under **When True**. An enabled plate with standby power reports a surface when any of its corner sensors sees one within GEL Reach. The state must hold for about a quarter second before it changes, so a brief missed reading does not trigger the action.
 
+The 2.5 m plate can mount on its underside. When stacking layers, adjust **Face Offset** to align their sensing heights.
+
 [Installation and other Faithless Industries blocks](README.md) · [Release notes](RELEASE-NOTES.md)

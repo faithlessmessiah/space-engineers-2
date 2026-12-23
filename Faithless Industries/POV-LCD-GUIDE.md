@@ -6,11 +6,20 @@ Use existing cockpit, control-seat, and standalone LCDs to watch docking points,
 
 1. Power an existing LCD, cockpit, or control seat. Put a **POV Controller**, **POV Connector** or **POV Camera 0.25 m** on the same connected ship.
 2. Open the LCD block, cockpit, or control seat in the Control Panel. For a block with several screens, first use **Selected Surface** to choose the one you want. Set **Content Mode** to **POV Camera**.
-3. Choose a camera or connector under **POV Cameras** and click **Add to Selection**. The first source starts the feed. Add others in the order you want to cycle. To remove a source, highlight it under **Selected POV Cameras** and click **Remove from Selection**.
+3. Set **Camera Selection** to **All Cameras** to automatically include every eligible POV source across the ship and connector-linked grids. Newly connected cameras join the list and disconnected cameras leave it. To make a specific list, choose a camera or connector under **POV Cameras** and select **Add to Selection**. Use **Remove from Selection** to remove a manually selected source.
 4. To switch feeds while seated, drag the LCD block or seat into the cockpit toolbar and choose **Cycle LCD POV**. A standalone LCD cycles its own list and wraps at the end. On a block with multiple screens, the action cycles the first configured POV surface. Each surface still stores its own list.
 5. To change night vision from a cockpit toolbar, timer, or Event Controller, drag the LCD block or seat into an action slot. Choose **Set Night Vision** and select **Off**, **Green**, or **White** under **Mode**, or choose **Cycle Night Vision** to step through all three with one button. A standalone LCD uses its own screen automatically. For a cockpit or seat with multiple displays, choose the assigned name under **Display**. If display names are unavailable, use the screen’s number in **Selected Surface**, starting at **1**. The slot keeps targeting the same screen after a rename. These actions apply to surfaces in **POV Camera** mode.
 
 Each display with at least two selected cameras cycles its own list in order every **5 seconds** by default. Change **Camera Change Interval** below the selected-camera list to any value from **1–60 seconds**, or set it to **0** for manual switching. The interval has no effect with a single selected camera. Manually cycling that display restarts its interval.
+
+## Relative Default Zoom and live camera control
+
+- On the desired LCD or seat surface, set **Relative Default Zoom** from 0 to 20. New and older unconfigured surfaces start at 5; zero is the normal unzoomed view.
+- Put **Select Camera for Zoom** for your source camera on the POV Controller's toolbar. Enter **Control Only**, activate that slot, and use the mouse wheel to move one level at a time. Displays showing that camera follow its zoom; the active Weapons Junction remains selected, so you can aim and fire independently.
+- The LCD remembers its last zoom level while switching controls or camera feeds during the game session. Its enabled title appends the signed change from the saved default, such as (+3) or (-2), omitting the suffix at the default. A new session starts from the saved baseline.
+- From a seat toolbar, timer or Event Controller, choose **Set Relative Default Zoom** and select the display and desired level.
+- Enable **Aiming Sight** in the source camera's terminal to show a centered reticle on all LCDs viewing that source.
+- Use Details **Copy/Paste** between compatible standalone LCDs or seats to transfer saved display settings, including the baseline, camera links and per-source rotation. Transient wheel adjustments are session state.
 
 ## Picture controls and camera titles
 
@@ -26,7 +35,7 @@ Camera lists, active sources, and display options save per screen. Renaming the 
 
 ## Branded static images
 
-In **Text and Image** mode, use the standard **Available Images** list to choose **Faithless Messiah - Faded** (2048 × 2048, wordless gray bust) or **Faithless Industries** (3072 × 2048, full-color logo with lettering). Use the faded bust as a background for native LCD text. Preserve Aspect Ratio can help keep either image's proportions on differently shaped screens. Text and image settings remain saved while a live POV feed is selected.
+In **Text and Image** mode, use the standard **Available Images** list to choose **Faithless Messiah** (2048 × 2048, wordless gray bust) or **Faithless Industries** (3072 × 2048, full-color logo with lettering). Use the faded bust as a background for native LCD text. Preserve Aspect Ratio can help keep either image's proportions on differently shaped screens. Text and image settings remain saved while a live POV feed is selected.
 
 ## Night Vision and headlights
 
@@ -34,7 +43,7 @@ In **Text and Image** mode, use the standard **Available Images** list to choose
 - **Green Phosphor** adds a green monochrome view in low light. Use it to see terrain contours and objects beyond the strongest part of the beam.
 - **White Phosphor** adds a cool blue-white monochrome view in low light. Choose it when that palette makes features easier for you to distinguish.
 
-Both phosphor modes fade in and out automatically. A short hold and separate light thresholds keep the display from flipping repeatedly when lighting changes near dusk or when the camera passes a light. Choosing a phosphor mode enables the automatic effect for that screen. Use the actions under [Set up and switch feeds](#set-up-and-switch-feeds) to select a mode from a timer, toolbar, or Event Controller.
+Both phosphor modes fade in and out automatically. Orbital cameras use their own exposure range, and zoom changes preserve the previous exposure history to reduce color flicker. A short hold and separate light thresholds keep the display from flipping repeatedly when lighting changes near dusk or when the camera passes a light. Choosing a phosphor mode enables the automatic effect for that screen. Use the actions under [Set up and switch feeds](#set-up-and-switch-feeds) to select a mode from a timer, toolbar, or Event Controller.
 
 The camera renders lamp coverage from its own viewpoint. The normal nighttime picture preserves faintly lit detail, and the feed uses a continuous spotlight beam without projected surface patterns or harsh louver bands. Point lights still follow the game’s shadow settings. This applies automatically to existing POV screens.
 

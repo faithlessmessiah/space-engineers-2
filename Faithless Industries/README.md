@@ -1,6 +1,6 @@
 # Faithless Industries for Space Engineers 2
 
-**Latest release: 1.2.4** · December 22, 2026
+**Latest release: 1.2.5** · December 22, 2026
 
 [Latest release on GitHub](https://github.com/faithlessmessiah/space-engineers-2/releases/latest)
 
@@ -8,13 +8,14 @@ Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to 
 
 ## Features and guides
 
-34 released add-on block definitions, including 13 original blocks and 21 resized stock blocks, plus three bundled blueprints. This gallery follows the latest public release. [See the complete inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md).
+36 released add-on block definitions, including 13 original blocks and 23 resized stock blocks, plus three bundled blueprints. This gallery follows the latest public release. [See the complete inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md).
 
 ### G.H.O.S.T. Plates and surface operations
 
 ![The three released G.H.O.S.T. Plates: 0.5 m, 1.5 m and 2.5 m](images/features/ghost-plates.jpg)
 
 - **[GHOST Plates](GHOST-PLATE-GUIDE.md)** · Since 1.2.0. Hover, brake toward a working gap, and park along terrain or fixed surfaces. Three sizes, four-corner sensing, leveling modes, and toolbar presets help tune anything from a scout sled to a cargo platform. In 1.2.2, the built-in lighting shows surface contact and lift corrections, detailed HUD titles show delivered lift, and **Sensor Active** can signal loss of surface.
+- **Stackable 2.5 m G.H.O.S.T. Plates (1.2.5).** The underside has a mounting face for stacking. Use Face Offset to align sensing heights.
 - **[Surface Attraction and moving cargo decks](GHOST-PLATE-GUIDE.md#surface-attraction)** · New in 1.2.3. Tune an optional pull toward an independent stationary or moving surface, use zero clearance for final capture, and damp drift relative to the carrier deck. Keep the crate's own grid and attached components outside the sensing path.
 
 ### Cockpit cameras, live LCDs and flight seat
@@ -27,6 +28,7 @@ Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to 
 - **[Live POV feeds on existing LCDs](POV-LCD-GUIDE.md)** · Since 1.2.1. Put cameras on a tool, docking face, or blind spot and route each to its own screen. Adjust frame rate, resolution, rotation, brightness, and titles. The display retains its last camera frame during updates to neighboring cockpit screens.
 - **[LCD cycling, night vision, and headlights](POV-LCD-GUIDE.md#night-vision-and-headlights)** · New in 1.2.2. Set a separate camera change interval for each screen. At night, choose a normal color view, Green Phosphor, or cool White Phosphor. A timer, Event Controller, or toolbar can set the mode for a specific screen. Headlights illuminate the camera view with a smoother beam.
 - **[LCD controls and display artwork](POV-LCD-GUIDE.md#picture-controls-and-camera-titles)** · New in 1.2.3. Set or cycle night vision from named cockpit displays or standalone LCDs, choose Extra Large camera titles, give unavailable feeds custom alternate titles, and select two Faithless Industries images in the native image library.
+- **[All Cameras, LCD zoom and aiming sights](POV-LCD-GUIDE.md#relative-default-zoom-and-live-camera-control)** · New in 1.2.5. Discover cameras across connected grids, cycle manually or automatically, select a camera to zoom up to 20× on its LCD feeds while continuing to aim and fire, and set a saved starting zoom for each display. Optional source aiming sights and improved night vision support precision work.
 - **[POV Camera 0.25 m](POV-CAMERA-GUIDE.md)** · New in 1.2.3. Add a compact, dedicated camera for live LCD feeds and direct remote viewing, with free look and zoom.
 - **[POV Connector](POV-CONNECTOR-GUIDE.md)** · Use the 0.5 m or 1.5 m connector’s docking-face camera for a straight-on approach. Choose ship-relative or connector-relative controls, or feed the view to an LCD.
 
@@ -36,6 +38,7 @@ Welcome to Faithless Industries. I'm **Faithless Messiah**. I built this mod to 
 
 - **[POV Controller](POV-CONTROLLER-GUIDE.md)** · Set up a remote camera and map mouse or keyboard inputs to mechanical axes. **Control Only**, added in 1.2.1, gives you those controls without leaving the cockpit view. Hold **Alt** for free look. In 1.2.2, **Lock on Stop** can hold a joint after you leave the seat.
 - **[Control Junction](CONTROL-JUNCTION-GUIDE.md)** · Coordinate several hinges, rotors, or pistons with one action. Use the mouse buttons to move the group in either direction, or **Shift** for slower positioning. In 1.2.2, the automatic hold can continue after you leave the seat.
+- **[Rotor and hinge positioning and reliable control](QUARTER-METER-JOINTS-GUIDE.md#move-to-angle)** · New in 1.2.5. Set precise angle presets in the terminal or toolbar, with independent axis control, smoother reversal and automatic lock restoration. Details Copy/Paste includes compatible controller, junction and LCD settings.
 - **[Magnetic plate lock status](MAGNETIC-LOCK-GUIDE.md)** · Since 1.2.1. Trigger an action when a magnet actually grips or releases. Use the stock Event Controller to update an LCD when the first crane magnet locks and the last one releases.
 - **[Weapons Junction](WEAPONS-JUNCTION-GUIDE.md)** · Operate a group from the seat or a POV Controller. Save an order for sequential fire, or use the reload options to manage the group.
 
@@ -55,6 +58,7 @@ The following illustrations use stock-style build-menu artwork and the revised s
 ![Rescaled atmospheric and ion thrusters, battery, gyroscope, spotlight and magnetic plate](images/features/propulsion-power-utility.jpg)
 
 - Atmospheric Thruster (0.5 m and 1.5 m), Ion Thruster (0.5 m), Battery, Gyroscope and Spotlight (0.25 m each).
+- **Antennas (1.2.5).** Adds Antenna 2 m (20 kW) and the single-cell-mount Antenna (Slim Mast) 1.5 m (15 kW), with native antenna behavior.
 - **Quarter-meter Spotlight visual update (1.2.4).** The nine louvers have been removed from the lamp face and the build-menu icon has been updated. The existing light controls, beam and mounting surfaces are retained.
 
 ![Original and revised quarter-meter spotlight rendered from the actual block models](images/features/spotlight-comparison.jpg)
@@ -85,7 +89,7 @@ The following illustrations use stock-style build-menu artwork and the revised s
 
 The bundled launcher installs all three blueprints into the local blueprint library.
 
-- **[Full block and blueprint inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md)** · All 34 custom/resized block definitions and three blueprints. The three saddle designs are alpha.
+- **[Full block and blueprint inventory](BLOCK-AND-BLUEPRINT-INVENTORY-GUIDE.md)** · All 36 custom/resized block definitions and three blueprints. The three saddle designs are alpha.
 
 ### Use the features together
 
@@ -101,7 +105,7 @@ See the [release notes](RELEASE-NOTES.md) for the full changes by version.
 
 The launcher runs a native plugin with your Windows account’s permissions. Use a download you trust. These instructions cover single-player worlds. Make a backup or copy of an existing world before opening it with a new release.
 
-1. [Download Faithless Industries 1.2.4](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.4/Faithless-Industries-1.2.4.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
+1. [Download Faithless Industries 1.2.5](https://github.com/faithlessmessiah/space-engineers-2/releases/download/v1.2.5/Faithless-Industries-1.2.5.zip), or use the ZIP you already received. See the [release notes](RELEASE-NOTES.md) for what changed in each version.
 2. Extract the entire ZIP into a new folder. Keep the DLLs, launcher scripts, and **Mod** folder together. The included `version.txt` identifies the package you extracted.
 
 Choose how you want to launch.
@@ -138,7 +142,8 @@ The Hub can launch the extracted Faithless Industries package through its **Extr
 
 - POV and junction settings and target references save with the world. Use Ctrl-click or Shift-click to select multiple rows in the block lists.
 - A POV on another connected grid is available while that grid is connected. Disconnecting ends an active remote POV. Reconnecting makes its assigned toolbar action usable again.
-- Copying POV Controller settings also copies its toolbar pages. On supported cockpit and control-seat toolbar pastes, **Enter POV** and **Control Only** actions keep their original slots and pages when the destination has the matching controllers. Pasted actions only keep valid targets on the destination's connected ship.
+- Opening a physical control panel on a controllable block selects that block in the full Control Panel. You can still select any other block.
+- Details Copy/Paste includes the POV Controller bindings and toolbar, compatible Control Junction and Weapons Junction settings, and the saved LCD camera selection and display settings on supported seats and standalone LCDs. Copying POV Controller settings also copies its toolbar pages. On supported cockpit and control-seat toolbar pastes, **Enter POV** and **Control Only** actions keep their original slots and pages when the destination has the matching controllers. Pasted actions only keep valid targets on the destination's connected ship.
 - If a save contains Faithless Industries blocks, use **Start Faithless Industries.cmd** or the [Prototype Hub launch steps](#launch-through-keens-prototype-hub). The standard Steam launch can run other worlds without this plugin.
 - If the blocks are missing, close the game and check that you extracted the full ZIP. When using the Hub, also check that **Extra args** points to both the DLL and the `.vrgproj` in that extracted folder.
 - If the launcher cannot find Steam, run the bundled **find-game.ps1** with the **-SteamDir** option and point it at the folder containing **steam.exe**.
